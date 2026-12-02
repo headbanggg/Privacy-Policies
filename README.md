@@ -1,11 +1,19 @@
-# Typeverse – Privacy Policy
+# Privacy Policies
 
-Typeverse Android uygulamasının gizlilik politikası (Türkçe ve İngilizce). GitHub Pages ile
-yayınlanır. Sayfa harici kaynak yüklemez (yazı tipi, script, analytics yok).
+Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages ile yayınlanır
+(`main` dalı, kök klasör). Sayfalar harici kaynak yüklemez (yazı tipi, script, analytics yok).
 
-- Sayfa: `index.html` (`#tr`, `#en`)
-- Yayın adresi: `https://headbanggg.github.io/typeverse-privacy/`
+| Uygulama | Klasör | Adres |
+| --- | --- | --- |
+| Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
 
-Uygulamada veri toplama değişince (yeni Firebase event'leri, reklam, yeni SDK) politika da
-güncellenmeli. Yürürlük tarihini her iki dilde değiştirmeyi unutmayın. Android tarafındaki event
-listesi: `~/AndroidStudioProjects/Typeverse/docs/FIREBASE.md`.
+## Yeni uygulama eklemek
+
+1. `<uygulama>/index.html` oluşturun (örnek: `typeverse/index.html`, Türkçe `#tr` ve İngilizce `#en`).
+2. Kökteki `index.html` listesine ve bu tabloya ekleyin.
+3. Play Console > App content > Privacy policy alanına klasörün adresini girin.
+
+Uygulamada veri toplama değişince (yeni analytics event'leri, reklam, yeni SDK) o uygulamanın
+politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilmeli.
+
+- Typeverse event listesi: `~/AndroidStudioProjects/Typeverse/docs/FIREBASE.md`
