@@ -5,6 +5,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 
 | Uygulama | Klasör | Adres |
 | --- | --- | --- |
+| Oktavia | `oktavia/` | https://headbanggg.github.io/Privacy-Policies/oktavia/ |
 | Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
 
 ## Yeni uygulama eklemek
@@ -16,4 +17,5 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 Uygulamada veri toplama değişince (yeni analytics event'leri, reklam, yeni SDK) o uygulamanın
 politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilmeli.
 
+- Oktavia event listesi: `~/Downloads/Oktavia/CLAUDE.md` ("Firebase" bölümü) ve `app/.../analytics/Analytics.kt`
 - Typeverse event listesi: `~/AndroidStudioProjects/Typeverse/docs/FIREBASE.md`
