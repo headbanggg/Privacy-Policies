@@ -5,6 +5,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 
 | Uygulama | Klasör | Adres |
 | --- | --- | --- |
+| Discolight (Android + iOS) | `discolight/` | https://headbanggg.github.io/Privacy-Policies/discolight/ |
 | El Feneri (Flashlight) | `flashlight/` | https://headbanggg.github.io/Privacy-Policies/flashlight/ |
 | Oktavia | `oktavia/` | https://headbanggg.github.io/Privacy-Policies/oktavia/ |
 | Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
@@ -20,4 +21,6 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
 
 - Oktavia event listesi: `~/Downloads/Oktavia/CLAUDE.md` ("Firebase" bölümü) ve `app/.../analytics/Analytics.kt`
 - Typeverse event listesi: `~/AndroidStudioProjects/Typeverse/docs/FIREBASE.md`
+- Discolight event listesi: `~/Documents/GitHub/Discolight` → `MainActivity.kt` (`logSelectContent`) ve
+  `~/Documents/GitHub/discolight-ios` → `MainViewModel.swift`
 - El Feneri event listesi: `~/Documents/GitHub/flashlight-android` → `LightViewModel.kt` (`logEvent` çağrıları)
