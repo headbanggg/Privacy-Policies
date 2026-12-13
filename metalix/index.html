@@ -29,78 +29,132 @@
 
 <p>Bu politika, Underground Mobile Apps (“biz”) tarafından geliştirilen Metalix mobil uygulamasının
 Android ve iOS sürümlerinin (paket adı / bundle ID <code>com.undergroundmobileapps.metalix</code>,
-“Uygulama”) verilerinizi nasıl ele aldığını açıklar. Metalix; metal profil ve malzemelerin ağırlık,
-hacim, yüzey alanı ve maliyetini hesaplayan bir hesap makinesidir.</p>
+“Uygulama”) hangi verileri topladığını, bu verileri nasıl kullandığını ve haklarınızı açıklar. Metalix;
+metal profil ve malzemelerin ağırlık, hacim, yüzey alanı ve maliyetini hesaplayan bir hesap
+makinesidir. Kişisel verileriniz bakımından veri sorumlusu Underground Mobile Apps’tir.</p>
 
 <h2>1. Özet</h2>
 <ul>
-  <li><strong>Uygulama kişisel veri toplamaz.</strong> Hiçbir veri bize, Google’a, Apple’a veya başka
-    üçüncü kişilere gönderilmez.</li>
-  <li>Uygulama internete bağlanmaz: Android sürümü internet izni istemez, iOS sürümü ağ bağlantısı
-    kurmaz.</li>
   <li>Hesap oluşturmanız gerekmez. Adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz.</li>
-  <li>Reklam, analiz (analytics), çökme raporlama veya takip araçları kullanılmaz. Uygulama içi satın
-    alma yoktur.</li>
-  <li>Uygulama hiçbir cihaz izni (konum, kamera, mikrofon, kişiler, dosyalar vb.) istemez.</li>
+  <li>Girdiğiniz ölçüler, fiyatlar, hesap sonuçları ve kendi eklediğiniz malzemelerin adları
+    <strong>cihazınızdan çıkmaz.</strong></li>
+  <li>Uygulamanın nasıl kullanıldığını anlamak ve hataları düzeltmek için Google Firebase hizmetlerini
+    (Analytics ve Crashlytics) kullanırız.</li>
+  <li>Uygulama Google AdMob reklamları gösterebilir. Reklamlar gösterildiğinde AdMob, reklam kimliği
+    dahil bazı cihaz verilerini toplar. Gerekli bölgelerde reklamlar için izniniz istenir.</li>
+  <li>Uygulama konum, kamera, mikrofon, kişiler veya dosyalar gibi cihaz izinleri istemez.</li>
 </ul>
 
 <h2>2. Cihazınızda saklanan veriler</h2>
-<p>Uygulamayı her açtığınızda kaldığınız yerden devam edebilmeniz için aşağıdaki ayarlar yalnızca
-cihazınızda (Android’de SharedPreferences, iOS’ta UserDefaults) saklanır:</p>
-<ul>
-  <li>seçtiğiniz birim sistemi (metrik veya imperyal),</li>
-  <li>en son seçtiğiniz şekil ve malzeme,</li>
-  <li>kendi eklediğiniz özel malzemelerin adı ve yoğunluğu.</li>
-</ul>
+<p>Uygulamayı açtığınızda kaldığınız yerden devam edebilmeniz için şu ayarlar yalnızca cihazınızda
+(Android’de SharedPreferences, iOS’ta UserDefaults) saklanır: birim sistemi (metrik veya imperyal), en son
+seçtiğiniz şekil ve malzeme, kendi eklediğiniz malzemelerin adı ve yoğunluğu. Reklam izni
+tercihleriniz Google’ın Kullanıcı Mesajlaşma Platformu (UMP) tarafından, iOS’ta izleme izni tercihiniz
+iOS tarafından cihazınızda saklanır.</p>
 <p>Girdiğiniz ölçüler, uzunluk, adet, fiyat ve hesap sonuçları yalnızca Uygulama açıkken bellekte
-tutulur ve kaydedilmez. Bu verilerin hiçbiri bize gönderilmez; onlara erişimimiz yoktur.</p>
+tutulur ve kaydedilmez. Bu veriler bize gönderilmez.</p>
+<p>Cihazınızda yedekleme açıksa bu ayarlar, işletim sisteminin yedekleme özelliğiyle Google hesabınıza
+(Android) veya iCloud ya da bilgisayar yedeğinize (iOS) yedeklenebilir. Bu yedeklere erişemeyiz.</p>
 
-<h2>3. Cihaz yedekleri</h2>
-<p>Cihazınızda yedekleme açıksa, yukarıdaki ayarlar işletim sisteminin yedekleme özelliği tarafından
-diğer uygulama verilerinizle birlikte yedeklenebilir: Android’de Google hesabınıza (Android yedekleme)
-ve cihazdan cihaza aktarımda, iOS’ta iCloud yedeğinize veya bilgisayar yedeğinize. Bu yedekler sizin
-hesabınızda, Google’ın veya Apple’ın kendi koşullarına göre tutulur; biz bunlara erişemeyiz.
-Yedeklemeyi cihazınızın ayarlarından kapatabilirsiniz.</p>
-
-<h2>4. Uygulama mağazaları</h2>
-<p>Uygulamayı Google Play veya App Store’dan indirdiğinizde, indirme ve ödeme işlemleri Google veya Apple
-tarafından kendi gizlilik politikalarına göre yürütülür. Mağazalar bize yalnızca toplu ve
-kimliksizleştirilmiş istatistikler (ör. indirme sayıları, uygulama sürümüne göre çökme oranları)
-sunabilir; bunlar sizi tanımlamamızı sağlamaz. Ayrıntılar için
-<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve
-<a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>.</p>
-
-<h2>5. Paylaşım ve satış</h2>
-<p>Veri toplamadığımız için verilerinizi kimseyle paylaşmayız ve satmayız.</p>
-
-<h2 id="veri-silme">6. Haklarınız ve verilerin silinmesi</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uygulanabildiği ölçüde Avrupa Birliği Genel
-Veri Koruma Tüzüğü (GDPR) kapsamındaki haklarınız saklıdır. Uygulama kişisel veri toplamadığı ve
-sunucularımızda sizinle ilgili veri bulunmadığı için silinecek veya size iletilecek bir kaydımız
-yoktur. Cihazınızdaki verileri istediğiniz zaman kendiniz silebilirsiniz:</p>
+<h2>3. Google Firebase ile toplanan veriler</h2>
+<p><strong>Google Analytics for Firebase</strong></p>
 <ul>
-  <li>Özel malzemeleri Uygulamadaki Malzemeler sekmesinden silebilirsiniz.</li>
-  <li>Tüm ayarları Android’de Uygulamanın verilerini temizleyerek
-    (<em>Ayarlar &gt; Uygulamalar &gt; Metalix &gt; Depolama &gt; Verileri temizle</em>), iOS’ta
-    Uygulamayı kaldırarak silebilirsiniz. Uygulamayı kaldırmak her iki platformda da tüm verilerini
-    siler.</li>
+  <li>Uygulama kullanımı: görüntülenen sekmeler, seçilen şekil, seçilen hazır malzeme ve malzeme
+    kategorisi (kendi eklediğiniz malzemeler yalnızca “özel” olarak, adı olmadan), birim sistemi
+    değişikliği, inşaat demiri çap kısayollarının kullanımı, özel malzeme ekleme ve silme, gizlilik
+    politikasının açılması, kullanım süresi ve oturumlar.</li>
+  <li>Hesap yapıldığında: şekil, malzeme kategorisi, birim sistemi, fiyat girilip girilmediği ve adet
+    aralığı (ör. “2-10”). Girdiğiniz ölçü, fiyat ve sonuç değerleri gönderilmez.</li>
+  <li>Cihaz ve uygulama bilgileri: cihaz modeli, işletim sistemi sürümü, dil, uygulama sürümü, uygulama
+    örnek kimliği (app instance ID), varsa reklam kimliği ve Uygulamayı nereden yüklediğiniz.</li>
+  <li>Yaklaşık konum: IP adresinizden türetilen ülke ve şehir düzeyinde konum. IP adresinin kendisi
+    Google Analytics’te saklanmaz.</li>
 </ul>
-<p>Sorularınız için aşağıdaki e-posta adresine yazabilirsiniz.</p>
+<p><strong>Firebase Crashlytics</strong>: çökme ve hata kayıtları, çökme anındaki cihaz durumu
+(model, işletim sistemi, bellek, ekran yönü) ve Crashlytics kurulum kimliği.</p>
 
-<h2>7. Çocuklar</h2>
-<p>Uygulama genel kullanıcılara yöneliktir ve 13 yaşından küçük çocuklar dahil hiç kimseden kişisel veri
-toplamaz.</p>
+<h2>4. Reklamlar (Google AdMob)</h2>
+<p>Uygulama, Google LLC tarafından sağlanan Google AdMob ile ekranın altında banner reklam gösterebilir.
+Reklamlar gösterildiğinde AdMob; reklam göstermek, reklam performansını ölçmek, sıklık sınırı uygulamak
+ve dolandırıcılığı önlemek için şu verileri toplayabilir:</p>
+<ul>
+  <li>reklam kimliği: Android’de Android Reklam Kimliği; iOS’ta yalnızca izleme izni verdiyseniz
+    Reklam Tanımlayıcısı (IDFA), ayrıca uygulama kurulum kimlikleri,</li>
+  <li>cihaz ve uygulama bilgileri (cihaz modeli, işletim sistemi sürümü, dil, uygulama sürümü),</li>
+  <li>IP adresinden türetilen yaklaşık konum,</li>
+  <li>reklam etkileşimleri (gösterimler, tıklamalar).</li>
+</ul>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve ilgili ABD eyaletlerindeki kullanıcılardan
+Google’ın Kullanıcı Mesajlaşma Platformu (UMP) aracılığıyla izin istenir. iOS’ta ayrıca Apple’ın izleme
+izni (App Tracking Transparency) sorulur; izin vermezseniz IDFA kullanılmaz ve reklamlar
+kişiselleştirilmez.</p>
+<ul>
+  <li>Android: Kişiselleştirilmiş reklamları cihazınızın <em>Ayarlar &gt; Google &gt; Reklamlar</em>
+    bölümünden kapatabilir veya reklam kimliğinizi silebilirsiniz.</li>
+  <li>iOS: İzleme iznini <em>Ayarlar &gt; Gizlilik ve Güvenlik &gt; İzleme</em> bölümünden istediğiniz
+    zaman değiştirebilirsiniz.</li>
+  <li>İzin sorulan bölgelerde reklam tercihlerinizi Uygulamadaki <em>Ayarlar &gt; Reklam gizlilik
+    ayarları</em> düğmesinden değiştirebilirsiniz.</li>
+</ul>
+<p>Ayrıntılar için: <a href="https://policies.google.com/technologies/partner-sites">Google, iş
+ortaklarının uygulamalarındaki bilgileri nasıl kullanır</a>.</p>
 
-<h2>8. Sorumluluk notu</h2>
+<h2>5. Verileri nasıl kullanırız</h2>
+<ul>
+  <li>Uygulamanın nasıl kullanıldığını anlamak ve Uygulamayı geliştirmek (ör. hangi şekillerin ve
+    malzemelerin kullanıldığını görmek).</li>
+  <li>Çökmeleri ve hataları bulup düzeltmek.</li>
+  <li>Uygulamayı ücretsiz sunabilmek için reklam göstermek.</li>
+</ul>
+<p>Verilerinizi satmayız.</p>
+
+<h2>6. Paylaşım ve yurt dışına aktarım</h2>
+<p>Yukarıdaki veriler Google tarafından işlenir ve Türkiye dışındaki sunucularda (ör. ABD ve Avrupa
+Birliği) saklanabilir. Ayrıntılar için
+<a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve
+<a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a> sayfalarına
+bakabilirsiniz. Yasal bir zorunluluk olmadıkça verilerinizi başka üçüncü kişilerle paylaşmayız. Tüm
+veriler şifreli bağlantılar (HTTPS) üzerinden iletilir.</p>
+
+<h2>7. Saklama süresi</h2>
+<ul>
+  <li>Cihazınızdaki veriler: siz silene kadar.</li>
+  <li>Google Analytics: kullanıcı ve etkinlik düzeyindeki veriler en fazla 14 ay. Toplu raporlar daha
+    uzun süre saklanabilir.</li>
+  <li>Firebase Crashlytics: çökme kayıtları ve ilişkili kimlikler 90 gün.</li>
+  <li>Google AdMob: Google’ın bu hizmet için belirlediği süreler boyunca.</li>
+</ul>
+
+<h2 id="veri-silme">8. Haklarınız ve verilerin silinmesi</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uygulanabildiği ölçüde Avrupa Birliği Genel
+Veri Koruma Tüzüğü (GDPR) kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme,
+işlenmesine itiraz etme ve şikâyette bulunma haklarına sahipsiniz. Uygulamada hesap olmadığı için sizi
+doğrudan tanımlayamayız. Talebinizi aşağıdaki e-posta adresine gönderin, makul ölçüde yardımcı oluruz.</p>
+<ul>
+  <li>Cihazınızdaki verileri Android’de Uygulamanın verilerini temizleyerek
+    (<em>Ayarlar &gt; Uygulamalar &gt; Metalix &gt; Depolama &gt; Verileri temizle</em>) veya her iki
+    platformda Uygulamayı kaldırarak silebilirsiniz. Özel malzemeleri Uygulamanın Malzemeler sekmesinden
+    de silebilirsiniz.</li>
+  <li>Firebase’de tutulan kullanım ve çökme verilerinin silinmesini istemek için
+    <a href="mailto:undergroundmobileapps@gmail.com?subject=Metalix%20veri%20silme">undergroundmobileapps@gmail.com</a>
+    adresine “Metalix veri silme” konulu bir e-posta gönderin. Talebinizi 30 gün içinde yanıtlarız. Bu
+    veriler ayrıca yukarıdaki saklama süreleri dolunca kendiliğinden silinir.</li>
+  <li>Reklam ve izleme tercihlerinizi 4. bölümde anlatıldığı gibi değiştirebilirsiniz.</li>
+</ul>
+
+<h2>9. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek veri
+toplamayız.</p>
+
+<h2>10. Sorumluluk notu</h2>
 <p>Hesaplar nominal ölçüler ve yoğunluklarla yapılır; gerçek ağırlıklar üretim toleransları nedeniyle
 farklı olabilir. Sonuçlar bilgilendirme amaçlıdır.</p>
 
-<h2>9. Değişiklikler</h2>
-<p>Uygulamaya veri işleyen bir özellik (ör. reklam, analiz veya bulut senkronizasyonu) eklersek, bu
-politikayı Uygulamanın o sürümü yayımlanmadan önce güncelleriz. Güncel hali her zaman bu sayfada
-yayımlanır ve yürürlük tarihi değiştirilir.</p>
+<h2>11. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Güncel hali her zaman bu sayfada yayımlanır ve yürürlük tarihi
+değiştirilir.</p>
 
-<h2>10. İletişim</h2>
+<h2>12. İletişim</h2>
 <p>Underground Mobile Apps<br>
 <a href="mailto:undergroundmobileapps@gmail.com?subject=Metalix">undergroundmobileapps@gmail.com</a></p>
 </article>
@@ -112,79 +166,134 @@ yayımlanır ve yürürlük tarihi değiştirilir.</p>
 <h1>Metalix Privacy Policy</h1>
 <p class="meta">Effective date: December 13, 2026</p>
 
-<p>This policy explains how the Android and iOS versions of the Metalix mobile app (package name /
-bundle ID <code>com.undergroundmobileapps.metalix</code>, the “App”), developed by Underground Mobile
-Apps (“we”), handle your data. Metalix is a calculator for the weight, volume, surface area and cost of
-metal profiles and materials.</p>
+<p>This policy explains what data the Android and iOS versions of the Metalix mobile app (package name /
+bundle ID <code>com.undergroundmobileapps.metalix</code>, the “App”), developed by Underground Mobile Apps
+(“we”), collect, how we use it, and your rights. Metalix is a calculator for the weight, volume, surface
+area and cost of metal profiles and materials. Underground Mobile Apps is the data controller for your
+personal data.</p>
 
 <h2>1. Summary</h2>
 <ul>
-  <li><strong>The App does not collect personal data.</strong> No data is sent to us, to Google, to
-    Apple or to any other third party.</li>
-  <li>The App does not connect to the internet: the Android version does not request the internet
-    permission, and the iOS version makes no network connections.</li>
   <li>You do not need an account. We do not ask for your name, email address or phone number.</li>
-  <li>No advertising, analytics, crash reporting or tracking tools are used. There are no in-app
-    purchases.</li>
-  <li>The App does not request any device permissions (location, camera, microphone, contacts, files,
-    etc.).</li>
+  <li>The dimensions, prices and results you enter and the names of materials you add
+    <strong>never leave your device.</strong></li>
+  <li>We use Google Firebase services (Analytics and Crashlytics) to understand how the App is used and
+    to fix errors.</li>
+  <li>The App may show Google AdMob ads. When ads are shown, AdMob collects some device data, including
+    an advertising identifier. Where required, you are asked for consent for ads.</li>
+  <li>The App does not request device permissions such as location, camera, microphone, contacts or
+    files.</li>
 </ul>
 
 <h2>2. Data stored on your device</h2>
 <p>So that you can pick up where you left off, the following settings are stored only on your device
-(SharedPreferences on Android, UserDefaults on iOS):</p>
-<ul>
-  <li>your unit system (metric or imperial),</li>
-  <li>the shape and material you last selected,</li>
-  <li>the names and densities of custom materials you add.</li>
-</ul>
+(SharedPreferences on Android, UserDefaults on iOS): your unit system (metric or imperial), the shape and
+material you last selected, and the names and densities of materials you add. Your ad consent choices
+are stored by Google’s User Messaging Platform (UMP), and on iOS your tracking choice is stored by
+iOS.</p>
 <p>The dimensions, length, quantity, price and results you enter are kept in memory only while the App
-is open and are not saved. None of this data is sent to us, and we have no access to it.</p>
+is open and are not saved. This data is not sent to us.</p>
+<p>If backups are turned on, these settings may be backed up by your operating system to your Google
+account (Android) or to your iCloud or computer backup (iOS). We cannot access these backups.</p>
 
-<h2>3. Device backups</h2>
-<p>If backups are turned on, these settings may be backed up together with your other app data by your
-operating system: to your Google account (Android backup) and during device-to-device transfer on
-Android, and to your iCloud or computer backup on iOS. These backups are kept in your account under
-Google’s or Apple’s own terms; we cannot access them. You can turn off backups in your device
-settings.</p>
-
-<h2>4. App stores</h2>
-<p>When you download the App from Google Play or the App Store, downloads and payments are handled by
-Google or Apple under their own privacy policies. The stores may provide us only with aggregated,
-de-identified statistics (e.g. download counts, crash rates per app version) that do not allow us to
-identify you. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the
-<a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
-
-<h2>5. Sharing and sale</h2>
-<p>Because we do not collect data, we do not share or sell your data.</p>
-
-<h2 id="data-deletion">6. Your rights and data deletion</h2>
-<p>Your rights under the Turkish Personal Data Protection Law No. 6698 (KVKK) and, where applicable, the
-EU General Data Protection Regulation (GDPR) are reserved. Because the App does not collect personal data
-and we hold no data about you on any server, we have no records to delete or provide to you. You can
-delete the data on your device yourself at any time:</p>
+<h2>3. Data collected through Google Firebase</h2>
+<p><strong>Google Analytics for Firebase</strong></p>
 <ul>
-  <li>You can delete custom materials in the App’s Materials tab.</li>
-  <li>You can delete all settings by clearing the App’s data on Android
-    (<em>Settings &gt; Apps &gt; Metalix &gt; Storage &gt; Clear data</em>) or by uninstalling the App on
-    iOS. Uninstalling the App deletes all of its data on both platforms.</li>
+  <li>App usage: tabs viewed, the shape selected, the built-in material and material category selected
+    (materials you add are recorded only as “custom”, without their name), unit system changes, use of
+    the rebar diameter shortcuts, adding and deleting custom materials, opening the privacy policy, usage
+    time and sessions.</li>
+  <li>When a calculation is made: the shape, material category, unit system, whether a price was entered
+    and a quantity range (e.g. “2-10”). The dimensions, prices and results you enter are not sent.</li>
+  <li>Device and app information: device model, operating system version, language, app version, app
+    instance ID, the advertising ID where available, and where you installed the App from.</li>
+  <li>Approximate location: country and city level location derived from your IP address. The IP address
+    itself is not stored in Google Analytics.</li>
 </ul>
-<p>If you have questions, write to the email address below.</p>
+<p><strong>Firebase Crashlytics</strong>: crash and error logs, device state at the time of the crash
+(model, operating system, memory, orientation) and a Crashlytics installation ID.</p>
 
-<h2>7. Children</h2>
-<p>The App is intended for a general audience and does not collect personal data from anyone, including
-children under 13.</p>
+<h2>4. Advertising (Google AdMob)</h2>
+<p>The App may show a banner ad at the bottom of the screen through Google AdMob, provided by Google LLC.
+When ads are shown, AdMob may collect the following to serve ads, measure their performance, cap
+frequency and prevent fraud:</p>
+<ul>
+  <li>an advertising identifier: the Android Advertising ID on Android; on iOS the Identifier for
+    Advertisers (IDFA) only if you allow tracking; and app installation identifiers,</li>
+  <li>device and app information (device model, OS version, language, app version),</li>
+  <li>approximate location derived from your IP address,</li>
+  <li>ad interactions (impressions, clicks).</li>
+</ul>
+<p>Users in the European Economic Area, the UK, Switzerland and applicable US states are asked for
+consent through Google’s User Messaging Platform (UMP). On iOS you are also asked for Apple’s tracking
+permission (App Tracking Transparency); if you decline, the IDFA is not used and ads are not
+personalised.</p>
+<ul>
+  <li>Android: you can opt out of personalised ads or delete your advertising ID in your device’s
+    <em>Settings &gt; Google &gt; Ads</em>.</li>
+  <li>iOS: you can change tracking permission at any time in <em>Settings &gt; Privacy &amp; Security
+    &gt; Tracking</em>.</li>
+  <li>In regions where consent is asked, you can change your ad choices with the <em>Settings &gt; Ad
+    privacy settings</em> button in the App.</li>
+</ul>
+<p>See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from
+sites or apps that use its services</a>.</p>
 
-<h2>8. Disclaimer</h2>
+<h2>5. How we use data</h2>
+<ul>
+  <li>To understand how the App is used and to improve it (e.g. which shapes and materials are used).</li>
+  <li>To find and fix crashes and errors.</li>
+  <li>To show ads so that the App can be offered for free.</li>
+</ul>
+<p>We do not sell your data.</p>
+
+<h2>6. Sharing and international transfers</h2>
+<p>The data above is processed by Google and may be stored on servers outside Türkiye (e.g. in the
+United States and the European Union). For details, see the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+<a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not
+share your data with other third parties unless required by law. All data is transmitted over encrypted
+connections (HTTPS).</p>
+
+<h2>7. Retention</h2>
+<ul>
+  <li>Data on your device: until you delete it.</li>
+  <li>Google Analytics: user and event level data for up to 14 months. Aggregated reports may be kept
+    longer.</li>
+  <li>Firebase Crashlytics: crash logs and associated identifiers for 90 days.</li>
+  <li>Google AdMob: for the periods set by Google for this service.</li>
+</ul>
+
+<h2 id="data-deletion">8. Your rights and data deletion</h2>
+<p>Under the Turkish Personal Data Protection Law No. 6698 (KVKK) and, where applicable, the EU General
+Data Protection Regulation (GDPR), you have the right to access your data, ask for it to be corrected or
+deleted, object to its processing and lodge a complaint. Because the App has no accounts, we cannot
+identify you directly. Send your request to the email address below and we will help as far as
+reasonably possible.</p>
+<ul>
+  <li>You can delete the data on your device by clearing the App’s data on Android
+    (<em>Settings &gt; Apps &gt; Metalix &gt; Storage &gt; Clear data</em>) or by uninstalling the App on
+    either platform. You can also delete custom materials in the App’s Materials tab.</li>
+  <li>To request deletion of the usage and crash data kept in Firebase, email
+    <a href="mailto:undergroundmobileapps@gmail.com?subject=Metalix%20data%20deletion">undergroundmobileapps@gmail.com</a>
+    with the subject “Metalix data deletion”. We respond within 30 days. This data is also deleted
+    automatically when the retention periods above expire.</li>
+  <li>You can change your ad and tracking choices as described in section 4.</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>The App is not directed to children under 13, and we do not knowingly collect data from children
+under 13.</p>
+
+<h2>10. Disclaimer</h2>
 <p>Calculations use nominal dimensions and densities; actual weights may differ because of manufacturing
 tolerances. Results are for information only.</p>
 
-<h2>9. Changes</h2>
-<p>If we add a feature that processes data (e.g. ads, analytics or cloud sync), we will update this
-policy before that version of the App is released. The current version is always published on this
-page with an updated effective date.</p>
+<h2>11. Changes</h2>
+<p>We may update this policy. The current version is always published on this page with an updated
+effective date.</p>
 
-<h2>10. Contact</h2>
+<h2>12. Contact</h2>
 <p>Underground Mobile Apps<br>
 <a href="mailto:undergroundmobileapps@gmail.com?subject=Metalix">undergroundmobileapps@gmail.com</a></p>
 </article>
