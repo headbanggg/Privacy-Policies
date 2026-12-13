@@ -59,10 +59,13 @@ tutulur ve kaydedilmez. Bu veriler bize gönderilmez.</p>
 <h2>3. Google Firebase ile toplanan veriler</h2>
 <p><strong>Google Analytics for Firebase</strong></p>
 <ul>
-  <li>Uygulama kullanımı: görüntülenen sekmeler, seçilen şekil, seçilen hazır malzeme ve malzeme
-    kategorisi (kendi eklediğiniz malzemeler yalnızca “özel” olarak, adı olmadan), birim sistemi
-    değişikliği, inşaat demiri çap kısayollarının kullanımı, özel malzeme ekleme ve silme, gizlilik
-    politikasının açılması, kullanım süresi ve oturumlar.</li>
+  <li>Uygulama içi etkileşimler: görüntülenen sekmeler, seçilen şekil, seçilen hazır malzeme ve
+    malzeme kategorisi (kendi eklediğiniz malzemeler yalnızca “özel” olarak, adı olmadan), seçimin
+    nereden ve aramayla yapılıp yapılmadığı (arama metni gönderilmez), malzeme seçicinin ve “malzeme
+    ekle” penceresinin açılması, hangi giriş alanının (ör. çap, uzunluk, adet) düzenlendiği (girilen
+    değer gönderilmez), 3B önizlemenin döndürülmesi, birim sistemi değişikliği, inşaat demiri çap
+    kısayollarının kullanımı, özel malzeme ekleme ve silme, gizlilik politikasının ve reklam gizlilik
+    ayarlarının açılması, kullanım süresi ve oturumlar.</li>
   <li>Hesap yapıldığında: şekil, malzeme kategorisi, birim sistemi, fiyat girilip girilmediği ve adet
     aralığı (ör. “2-10”). Girdiğiniz ölçü, fiyat ve sonuç değerleri gönderilmez.</li>
   <li>Cihaz ve uygulama bilgileri: cihaz modeli, işletim sistemi sürümü, dil, uygulama sürümü, uygulama
@@ -72,6 +75,9 @@ tutulur ve kaydedilmez. Bu veriler bize gönderilmez.</p>
 </ul>
 <p><strong>Firebase Crashlytics</strong>: çökme ve hata kayıtları, çökme anındaki cihaz durumu
 (model, işletim sistemi, bellek, ekran yönü) ve Crashlytics kurulum kimliği.</p>
+<p><strong>Firebase Remote Config</strong>: Uygulamadaki bazı ayarları (ör. reklamların gösterilip
+gösterilmeyeceği) güncelleme yapmadan değiştirebilmek için kullanılır. Bunun için Firebase kurulum
+kimliği, uygulama sürümü, dil ve ülke bilgisi Firebase’e gönderilir.</p>
 
 <h2>4. Reklamlar (Google AdMob)</h2>
 <p>Uygulama, Google LLC tarafından sağlanan Google AdMob ile ekranın altında banner reklam gösterebilir.
@@ -199,10 +205,13 @@ account (Android) or to your iCloud or computer backup (iOS). We cannot access t
 <h2>3. Data collected through Google Firebase</h2>
 <p><strong>Google Analytics for Firebase</strong></p>
 <ul>
-  <li>App usage: tabs viewed, the shape selected, the built-in material and material category selected
-    (materials you add are recorded only as “custom”, without their name), unit system changes, use of
-    the rebar diameter shortcuts, adding and deleting custom materials, opening the privacy policy, usage
-    time and sessions.</li>
+  <li>In-app interactions: tabs viewed, the shape selected, the built-in material and material category
+    selected (materials you add are recorded only as “custom”, without their name), where a material was
+    selected and whether search was used (the search text is not sent), opening the material picker and
+    the “add material” dialog, which input field was edited (e.g. diameter, length, quantity; the value is
+    not sent), rotating the 3D preview, unit system changes, use of the rebar diameter shortcuts, adding
+    and deleting custom materials, opening the privacy policy and the ad privacy settings, usage time and
+    sessions.</li>
   <li>When a calculation is made: the shape, material category, unit system, whether a price was entered
     and a quantity range (e.g. “2-10”). The dimensions, prices and results you enter are not sent.</li>
   <li>Device and app information: device model, operating system version, language, app version, app
@@ -212,6 +221,9 @@ account (Android) or to your iCloud or computer backup (iOS). We cannot access t
 </ul>
 <p><strong>Firebase Crashlytics</strong>: crash and error logs, device state at the time of the crash
 (model, operating system, memory, orientation) and a Crashlytics installation ID.</p>
+<p><strong>Firebase Remote Config</strong>: used to change some App settings (e.g. whether ads are shown)
+without an app update. For this, a Firebase installation ID, the app version, language and country are
+sent to Firebase.</p>
 
 <h2>4. Advertising (Google AdMob)</h2>
 <p>The App may show a banner ad at the bottom of the screen through Google AdMob, provided by Google LLC.
