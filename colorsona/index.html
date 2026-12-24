@@ -34,9 +34,9 @@ Kişisel verileriniz bakımından veri sorumlusu Underground Mobile Apps’tir.<
 <h2>1. Özet</h2>
 <ul>
   <li>Hesap oluşturmanız gerekmez. Adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz.</li>
-  <li>Çektiğiniz fotoğraf yalnızca cihazınızda analiz edilir. Kaydedilmez; bize veya Google’a
-    gönderilmez.</li>
-  <li>Test sonuçlarınız fotoğrafsız olarak yalnızca cihazınızda saklanır.</li>
+  <li>Çektiğiniz fotoğraf yalnızca cihazınızda analiz edilir; bize veya Google’a gönderilmez.</li>
+  <li>Test sonuçlarınız, sonuç ekranında gösterilen yüz fotoğrafınızla birlikte yalnızca cihazınızda
+    saklanır.</li>
   <li>Uygulama analiz (ör. Firebase), reklam veya izleme aracı kullanmaz.</li>
   <li>İnternet bağlantısı yalnızca ünlü fotoğraflarını Wikimedia Commons’tan indirmek için kullanılır.</li>
   <li>Fotoğrafta yüzü ve saçı bulmak için kullanılan Google MediaPipe, kütüphanenin performansı ve
@@ -46,22 +46,25 @@ Kişisel verileriniz bakımından veri sorumlusu Underground Mobile Apps’tir.<
 <h2>2. Kamera ve fotoğrafınız</h2>
 <p>Kamera izni yalnızca ölçüm ekranı açıkken kullanılır. Kamera önizlemesi ve çektiğiniz fotoğraf
 cihazınızın belleğinde işlenir: yüzünüz, gözleriniz ve saçınız bulunur; ten, kaş, saç ve göz
-renkleriniz ile ortam ışığı ölçülür. Fotoğraf ve önizleme kareleri diske yazılmaz ve hiçbir sunucuya
-gönderilmez. Sonuç ekranında gösterilen portre, o ekran kapandığında bellekten silinir.</p>
+renkleriniz ile ortam ışığı ölçülür. Fotoğraf ve önizleme kareleri hiçbir sunucuya gönderilmez;
+önizleme kareleri ve tam çözünürlüklü fotoğraf diske yazılmaz. Sonuç ekranında gösterilen, yüzünüzü
+içeren kesit (portre) ise kayıtlı sonucunuzu yeniden açtığınızda renkleri yüzünüzde deneyebilmeniz için
+küçültülerek sonucunuzla birlikte cihazınıza kaydedilir.</p>
 
 <h2>3. Cihazınızda saklanan veriler</h2>
 <ul>
   <li><strong>Test sonuçları:</strong> ölçülen ten, kaş, saç ve göz renkleri; mevsim ve alt tip
     olasılıkları; ölçüm modu ve çekim anındaki ışık durumu; “Sonucu netleştir” sorularına verdiğiniz
-    cevaplar (damar rengi, takı, saçın doğal olup olmadığı); seçtiğiniz renk ve tarih. Fotoğraf
-    saklanmaz.</li>
+    cevaplar (damar rengi, takı, saçın doğal olup olmadığı); seçtiğiniz renk ve tarih.</li>
+  <li><strong>Portre:</strong> her sonuç için sonuç ekranında gösterilen, yüzünüzü içeren küçültülmüş
+    fotoğraf. Sonucu sildiğinizde portresi de silinir.</li>
   <li><strong>Tercihler:</strong> çekim ipuçları ekranı için “Bir daha gösterme” seçimi.</li>
   <li><strong>Ünlü fotoğrafları:</strong> yeniden indirilmemeleri için cihazın önbelleğinde
     tutulabilir.</li>
 </ul>
 <p>Bu veriler Uygulamanın cihazdaki özel klasöründe tutulur, bize gönderilmez ve Android bulut
-yedeğine alınmaz. Sonuçlarınızı Uygulamanın Geçmiş ekranından tek tek veya hepsini birden
-silebilirsiniz. Android ayarlarından Uygulamanın verilerini temizlemek veya Uygulamayı kaldırmak tüm
+yedeğine alınmaz. Sonuçlarınızı portreleriyle birlikte Uygulamanın Geçmiş ekranından tek tek veya
+hepsini birden, ya da açık olan sonucu sonuç ekranından silebilirsiniz. Android ayarlarından Uygulamanın verilerini temizlemek veya Uygulamayı kaldırmak tüm
 verileri siler.</p>
 
 <h2>4. Wikimedia’dan indirilen ünlü fotoğrafları</h2>
@@ -137,9 +140,9 @@ for your personal data.</p>
 <h2>1. Summary</h2>
 <ul>
   <li>You do not need an account. We do not ask for your name, email address or phone number.</li>
-  <li>The photo you take is analyzed only on your device. It is not saved and is not sent to us or to
-    Google.</li>
-  <li>Your test results are stored, without the photo, only on your device.</li>
+  <li>The photo you take is analyzed only on your device and is not sent to us or to Google.</li>
+  <li>Your test results are stored only on your device, together with the face photo shown on the
+    result screen.</li>
   <li>The App uses no analytics (e.g. Firebase), advertising or tracking tools.</li>
   <li>The internet connection is used only to download celebrity photos from Wikimedia Commons.</li>
   <li>Google MediaPipe, which finds the face and hair in the photo, sends metrics about the
@@ -150,22 +153,26 @@ for your personal data.</p>
 <p>The camera permission is used only while the measuring screen is open. The camera preview and the
 photo you take are processed in your device’s memory: your face, eyes and hair are located, and the
 colors of your skin, brows, hair and eyes as well as the ambient light are measured. Photos and preview
-frames are never written to storage and are never sent to any server. The portrait shown on the result
-screen is removed from memory when that screen is closed.</p>
+frames are never sent to any server; preview frames and the full-resolution photo are never written to
+storage. The crop of your face (portrait) shown on the result screen is downscaled and saved on your
+device together with your result, so that you can try colors against your face when you open the saved
+result again.</p>
 
 <h2>3. Data stored on your device</h2>
 <ul>
   <li><strong>Test results:</strong> the measured colors of your skin, brows, hair and eyes; season and
     subtype probabilities; the capture mode and the lighting conditions at capture; your answers to the
     “Refine your result” questions (vein color, jewelry, whether your hair is its natural color); the
-    color you selected and the date. The photo is not stored.</li>
+    color you selected and the date.</li>
+  <li><strong>Portrait:</strong> for each result, the downscaled photo of your face shown on the result
+    screen. Deleting a result also deletes its portrait.</li>
   <li><strong>Preferences:</strong> the “Don’t show this again” choice for the capture tips screen.</li>
   <li><strong>Celebrity photos:</strong> may be kept in the device cache so they are not downloaded
     again.</li>
 </ul>
 <p>This data is kept in the App’s private folder on your device, is not sent to us and is not included
-in Android cloud backups. You can delete your results one by one or all at once from the App’s History
-screen. Clearing the App’s data in Android settings or uninstalling the App deletes all of it.</p>
+in Android cloud backups. You can delete your results together with their portraits one by one or all
+at once from the App’s History screen, or delete the open result from the result screen. Clearing the App’s data in Android settings or uninstalling the App deletes all of it.</p>
 
 <h2>4. Celebrity photos downloaded from Wikimedia</h2>
 <p>The celebrity photos shown in the color season guide and on the result screen are downloaded from
