@@ -25,10 +25,11 @@
 <!-- ====================================================================== TR -->
 <article id="tr" lang="tr">
 <h1>Colorsona Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 25 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 26 Aralık 2026</p>
 
 <p>Bu politika, Underground Mobile Apps (“biz”) tarafından geliştirilen Colorsona mobil uygulamasının
-(“Uygulama”) hangi verileri kullandığını, bu verileri nasıl işlediğini ve haklarınızı açıklar.
+Android ve iOS sürümlerinin (paket adı / bundle ID <code>com.undergroundmobileapps.colorsona</code>;
+“Uygulama”) hangi verileri kullandığını, bu verileri nasıl işlediğini ve haklarınızı açıklar.
 Kişisel verileriniz bakımından veri sorumlusu Underground Mobile Apps’tir.</p>
 
 <h2>1. Özet</h2>
@@ -40,7 +41,8 @@ Kişisel verileriniz bakımından veri sorumlusu Underground Mobile Apps’tir.<
   <li>Test sonuçlarınız, sonuç ekranında gösterilen yüz fotoğrafınızla birlikte yalnızca cihazınızda
     saklanır.</li>
   <li>Uygulama, giderlerini karşılamak için Google AdMob reklamları gösterir. Avrupa Ekonomik Alanı,
-    Birleşik Krallık ve İsviçre’de kişiselleştirilmiş reklamlar için izniniz istenir. Colorsona Plus’ı
+    Birleşik Krallık ve İsviçre’de kişiselleştirilmiş reklamlar için izniniz istenir; iOS’ta ayrıca Apple’ın
+    izleme izni sorulur. Colorsona Plus’ı
     satın alarak reklamları kaldırabilirsiniz.</li>
   <li>Uygulamayı geliştirmek için kullanım istatistikleri ve çökme raporları Google Firebase’e gönderilir.
     Bunu Hakkında ekranından kapatabilirsiniz. Fotoğrafınız, portreniz ve ölçülen renkleriniz bu verilere
@@ -57,8 +59,8 @@ renkleriniz ile ortam ışığı ölçülür. Fotoğraf ve önizleme kareleri hi
 içeren kesit (portre) ise kayıtlı sonucunuzu yeniden açtığınızda renkleri yüzünüzde deneyebilmeniz için
 küçültülerek sonucunuzla birlikte cihazınıza kaydedilir.</p>
 <p><strong>Paylaşım:</strong> “Sonucunu paylaş” ile renk tipinizi gösteren bir görsel oluşturulur.
-Portrenizi bu görsele eklemek isteğe bağlıdır (“Fotoğrafımı ekle”). Görsel, Android’in paylaşım
-menüsünden seçtiğiniz uygulamaya iletilir; Uygulama kendiliğinden hiçbir yere göndermez. Paylaştığınız
+Portrenizi bu görsele eklemek isteğe bağlıdır (“Fotoğrafımı ekle”). Görsel, cihazınızın paylaşım
+menüsünden (Android veya iOS) seçtiğiniz uygulamaya iletilir; Uygulama kendiliğinden hiçbir yere göndermez. Paylaştığınız
 görsel, seçtiğiniz uygulamanın gizlilik politikasına tabidir.</p>
 
 <h2>3. Cihazınızda saklanan veriler</h2>
@@ -73,14 +75,16 @@ görsel, seçtiğiniz uygulamanın gizlilik politikasına tabidir.</p>
   <li><strong>Satın alma ve kilit durumu:</strong> Colorsona Plus’ın açık olup olmadığı, reklam izleyerek
     açtığınız özellikler ve süreleri.</li>
   <li><strong>Reklam izni:</strong> onay formunda yaptığınız seçim (yalnızca formun gösterildiği
-    bölgelerde).</li>
+    bölgelerde). iOS’ta izleme izni tercihiniz iOS tarafından saklanır.</li>
   <li><strong>Ünlü fotoğrafları:</strong> yeniden indirilmemeleri için cihazın önbelleğinde
     tutulabilir.</li>
 </ul>
-<p>Bu veriler Uygulamanın cihazdaki özel klasöründe tutulur, bize gönderilmez ve Android bulut
-yedeğine alınmaz. Sonuçlarınızı portreleriyle birlikte Uygulamanın Geçmiş ekranından tek tek veya
+<p>Bu veriler Uygulamanın cihazdaki özel klasöründe tutulur ve bize gönderilmez. Android’de hiçbiri
+bulut yedeğine alınmaz. iOS’ta test sonuçları ve portreler iCloud veya bilgisayar yedeğine alınmaz;
+tercihler ile satın alma ve kilit durumu ise cihaz yedeğinize dahil olabilir. Bu yedeklere
+erişemeyiz. Sonuçlarınızı portreleriyle birlikte Uygulamanın Geçmiş ekranından tek tek veya
 hepsini birden, ya da açık olan sonucu sonuç ekranından silebilirsiniz. Android ayarlarından Uygulamanın
-verilerini temizlemek veya Uygulamayı kaldırmak tüm verileri siler.</p>
+verilerini temizlemek veya Uygulamayı (Android ya da iOS) kaldırmak tüm verileri siler.</p>
 
 <h2>4. Kullanım istatistikleri ve çökme raporları (Google Firebase)</h2>
 <p>Hangi özelliklerin kullanıldığını görmek ve hataları düzeltmek için Google LLC’nin Google Analytics for
@@ -89,12 +93,12 @@ Firebase ve Firebase Crashlytics hizmetlerini kullanırız.</p>
   <li><strong>Gönderilenler:</strong> açılan ekranlar ve yapılan işlemler (ör. testin başlaması ve
     tamamlanması, ölçüm modu, bulunan renk tipi ve güven düzeyi, ışığın uygun olup olmadığı, testin neden
     reddedildiği; kumaş testi, netleştirme, paylaşım, reklamla kilit açma ve satın alma adımlarının
-    kullanılması ve sonucu); uygulama sürümü, cihaz modeli, Android sürümü, dil ve IP adresinden
+    kullanılması ve sonucu); uygulama sürümü, cihaz modeli, işletim sistemi sürümü, dil ve IP adresinden
     çıkarılan yaklaşık ülke/bölge; Firebase’in rastgele oluşturduğu uygulama kurulum kimlikleri. Uygulama
     çökerse hata kaydı, çökme anındaki uygulama ve cihaz durumu ve açık olan ekranın adı.</li>
   <li><strong>Gönderilmeyenler:</strong> fotoğrafınız, portreniz, ölçülen renkleriniz, netleştirme
-    sorularına verdiğiniz cevaplar, satın alma ödeme bilgileri. Analytics; reklam kimliğinizi ve Android
-    kimliğinizi toplamaz ve reklam kişiselleştirmesi için kullanılmaz.</li>
+    sorularına verdiğiniz cevaplar, satın alma ödeme bilgileri. Analytics; reklam kimliğinizi (Android Reklam Kimliği,
+    iOS’ta IDFA), Android kimliğinizi ve iOS’taki satıcı tanımlayıcısını (IDFV) toplamaz ve reklam kişiselleştirmesi için kullanılmaz.</li>
   <li><strong>Kapatma:</strong> Hakkında ekranındaki “Kullanım istatistikleri ve çökme raporları”
     seçeneğini kapattığınızda Uygulama bu verileri göndermeyi bırakır ve henüz gönderilmemiş çökme
     raporlarını siler.</li>
@@ -109,30 +113,38 @@ yalnızca siz istediğinizde izlenen ödüllü reklamlar (ikinci tip karşılaş
 şablonlarını açmak için). Colorsona Plus sahiplerine reklam gösterilmez.</p>
 <ul>
   <li><strong>Toplanan veriler:</strong> Google Mobile Ads SDK; IP adresi (yaklaşık konum için), reklam
-    kimliği ve uygulama grubu kimliği gibi cihaz tanımlayıcıları, cihaz bilgileri, reklam etkileşimleri
+    kimliği (Android’de Android Reklam Kimliği; iOS’ta yalnızca izleme izni verdiyseniz Reklam Tanımlayıcısı,
+    IDFA), Android’de uygulama grubu kimliği ve iOS’ta satıcı tanımlayıcısı (IDFV) gibi cihaz tanımlayıcıları, cihaz bilgileri, reklam etkileşimleri
     ve teşhis bilgilerini toplar ve Google ile paylaşır. Bu veriler reklam gösterme, ölçme ve sahtekârlığı
     önleme amacıyla kullanılır.</li>
   <li><strong>İzin:</strong> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de Google’ın onay formu
     reklamlardan önce gösterilir; kişiselleştirilmiş reklamlar yalnızca izninizle gösterilir. Seçiminizi
     Hakkında ekranındaki “Reklam gizlilik seçenekleri”nden istediğiniz zaman değiştirebilirsiniz (bu
     seçenek yalnızca gerektiği bölgelerde görünür).</li>
-  <li><strong>Diğer bölgeler:</strong> Reklam kimliğinizi Android ayarlarında (Gizlilik &gt; Reklamlar)
-    sıfırlayabilir veya silebilirsiniz.</li>
+  <li><strong>iOS’ta izleme izni:</strong> Apple’ın izleme izni (App Tracking Transparency) sorulur.
+    Google’ın onay mesajı bu izinden önce kısa bir açıklama gösterebilir. İzin vermezseniz IDFA kullanılmaz
+    ve reklamlar sizi diğer şirketlerin uygulamaları ve web siteleri arasında izlemeden gösterilir.</li>
+  <li><strong>Reklam kimliği:</strong> Android’de reklam kimliğinizi ayarlardan (Gizlilik &gt; Reklamlar)
+    sıfırlayabilir veya silebilirsiniz. iOS’ta izleme iznini <em>Ayarlar &gt; Gizlilik ve Güvenlik &gt;
+    İzleme</em> bölümünden istediğiniz zaman değiştirebilirsiniz.</li>
 </ul>
 <p>Google’ın bu verileri nasıl kullandığı için
 <a href="https://policies.google.com/technologies/partner-sites">Google, iş ortaklarımızın sitelerini
 veya uygulamalarını kullandığınızda verileri nasıl kullanır</a> sayfasına bakabilirsiniz.</p>
 
 <h2>6. Satın alımlar (Colorsona Plus)</h2>
-<p>Colorsona Plus, Google Play üzerinden yapılan tek seferlik bir satın almadır: reklamları kaldırır,
-ikinci tip karşılaştırmasını ve tüm paylaşım şablonlarını kalıcı olarak açar. Ödeme Google Play
-tarafından alınır ve Google Play’in koşullarına tabidir; kart veya ödeme bilgilerinizi görmeyiz. Uygulama,
-Google Play’den yalnızca satın almanın onaylandığı bilgisini alır ve Plus durumunu cihazınızda saklar.</p>
+<p>Colorsona Plus, Android’de Google Play, iOS’ta App Store üzerinden yapılan tek seferlik bir satın
+almadır: reklamları kaldırır,
+ikinci tip karşılaştırmasını ve tüm paylaşım şablonlarını kalıcı olarak açar. Ödeme Google Play veya
+Apple tarafından alınır ve ilgili mağazanın koşullarına tabidir; kart veya ödeme bilgilerinizi görmeyiz.
+Uygulama, mağazadan yalnızca satın almanın onaylandığı bilgisini alır ve Plus durumunu cihazınızda
+saklar. iOS’ta Hakkında ekranındaki “Satın alımları geri yükle” ile satın almanızı yeni bir cihazda
+yeniden etkinleştirebilirsiniz.</p>
 
 <h2>7. Wikimedia’dan indirilen ünlü fotoğrafları</h2>
 <p>Renk mevsimi rehberinde ve sonuç ekranında gösterilen ünlü fotoğrafları, Wikimedia Foundation’ın
 işlettiği Wikimedia Commons’tan indirilir. Bu istekler sırasında Wikimedia; cihazınızın IP adresini,
-Uygulamanın adını (“Colorsona/1.0”) ve istenen fotoğrafı görebilir. Bu bilgiler
+Uygulamanın adını (“Colorsona/1.0”, iOS’ta “Colorsona/1.0 (iOS)”) ve istenen fotoğrafı görebilir. Bu bilgiler
 <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation Gizlilik
 Politikası</a>na tabidir. Fotoğrafınız, sonuçlarınız veya başka bir veriniz bu isteklerle
 gönderilmez.</p>
@@ -159,7 +171,7 @@ Bildirimi</a> sayfasına bakabilirsiniz.</p>
 
 <h2>10. Paylaşım ve yurt dışına aktarım</h2>
 <p>Verileri yalnızca bu politikada anlatılan hizmet sağlayıcılarla paylaşırız: Google LLC (Firebase,
-AdMob, Google Play, MediaPipe) ve Wikimedia Foundation. Bu kuruluşların sunucuları Türkiye dışında
+AdMob, Google Play, MediaPipe), Apple Inc. (App Store, yalnızca iOS’ta) ve Wikimedia Foundation. Bu kuruluşların sunucuları Türkiye dışında
 (ör. ABD ve Avrupa Birliği) bulunabilir; aktarılan veriler yukarıda bağlantısı verilen politikalara
 tabidir.</p>
 
@@ -169,7 +181,7 @@ tabidir.</p>
   <li>Kullanım istatistikleri: Google Analytics’teki veri saklama ayarına göre (kullanıcı ve olay
     düzeyindeki veriler için varsayılan 2 ay; toplu raporlar daha uzun saklanabilir).</li>
   <li>Çökme raporları: Firebase Crashlytics tarafından 90 gün.</li>
-  <li>Google (AdMob, Google Play, MediaPipe) ve Wikimedia’nın aldığı bilgiler: bu kuruluşların kendi
+  <li>Google (AdMob, Google Play, MediaPipe), Apple ve Wikimedia’nın aldığı bilgiler: bu kuruluşların kendi
     politikalarında belirtilen süreler boyunca.</li>
 </ul>
 
@@ -178,7 +190,8 @@ tabidir.</p>
 Veri Koruma Tüzüğü (GDPR) kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme,
 işlenmesine itiraz etme, izninizi geri alma ve şikâyette bulunma haklarına sahipsiniz. Cihazınızdaki
 verilere her zaman kendiniz erişebilir ve onları silebilirsiniz. Kullanım istatistiklerini ve çökme
-raporlarını Hakkında ekranından, reklam iznini “Reklam gizlilik seçenekleri”nden yönetebilirsiniz.
+raporlarını Hakkında ekranından, reklam iznini “Reklam gizlilik seçenekleri”nden, iOS’ta izleme iznini cihaz ayarlarından
+yönetebilirsiniz.
 Sorularınız ve talepleriniz için aşağıdaki e-posta adresine yazabilirsiniz.</p>
 
 <h2>13. Çocuklar</h2>
@@ -199,9 +212,10 @@ değiştirilir.</p>
 <!-- ====================================================================== EN -->
 <article id="en" lang="en">
 <h1>Colorsona Privacy Policy</h1>
-<p class="meta">Effective date: December 25, 2026</p>
+<p class="meta">Effective date: December 26, 2026</p>
 
-<p>This policy explains what data the Colorsona mobile app (the “App”), developed by Underground Mobile
+<p>This policy explains what data the Android and iOS versions of the Colorsona mobile app (package name /
+bundle ID <code>com.undergroundmobileapps.colorsona</code>; the “App”), developed by Underground Mobile
 Apps (“we”), uses, how it is processed, and your rights. Underground Mobile Apps is the data controller
 for your personal data.</p>
 
@@ -213,7 +227,8 @@ for your personal data.</p>
   <li>Your test results are stored only on your device, together with the face photo shown on the
     result screen.</li>
   <li>The App shows Google AdMob ads to cover its costs. In the European Economic Area, the United
-    Kingdom and Switzerland, your consent is requested for personalized ads. You can remove ads by
+    Kingdom and Switzerland, your consent is requested for personalized ads; on iOS you are also asked
+    for Apple’s tracking permission. You can remove ads by
     buying Colorsona Plus.</li>
   <li>Usage statistics and crash reports are sent to Google Firebase to improve the App. You can turn
     this off on the About screen. Your photo, your portrait and your measured colors are not part of this
@@ -231,8 +246,8 @@ storage. The crop of your face (portrait) shown on the result screen is downscal
 device together with your result, so that you can try colors against your face when you open the saved
 result again.</p>
 <p><strong>Sharing:</strong> “Share your result” creates an image showing your color type. Adding your
-portrait to it is optional (“Include my photo”). The image is handed to the app you pick in Android’s
-share menu; the App never sends it anywhere on its own. Once shared, the image is subject to the privacy
+portrait to it is optional (“Include my photo”). The image is handed to the app you pick in your device’s
+share menu (Android or iOS); the App never sends it anywhere on its own. Once shared, the image is subject to the privacy
 policy of the app you chose.</p>
 
 <h2>3. Data stored on your device</h2>
@@ -248,14 +263,16 @@ policy of the app you chose.</p>
   <li><strong>Purchase and unlock status:</strong> whether Colorsona Plus is active, and the features you
     unlocked by watching an ad and how long they stay open.</li>
   <li><strong>Ad consent:</strong> your choice in the consent form (only in regions where the form is
-    shown).</li>
+    shown). On iOS your tracking choice is stored by iOS.</li>
   <li><strong>Celebrity photos:</strong> may be kept in the device cache so they are not downloaded
     again.</li>
 </ul>
-<p>This data is kept in the App’s private folder on your device, is not sent to us and is not included
-in Android cloud backups. You can delete your results together with their portraits one by one or all
+<p>This data is kept in the App’s private folder on your device and is not sent to us. On Android none
+of it is included in cloud backups. On iOS your test results and portraits are excluded from iCloud and
+computer backups, while your preferences and purchase and unlock status may be included in your device
+backup. We cannot access these backups. You can delete your results together with their portraits one by one or all
 at once from the App’s History screen, or delete the open result from the result screen. Clearing the
-App’s data in Android settings or uninstalling the App deletes all of it.</p>
+App’s data in Android settings or uninstalling the App (Android or iOS) deletes all of it.</p>
 
 <h2>4. Usage statistics and crash reports (Google Firebase)</h2>
 <p>We use Google LLC’s Google Analytics for Firebase and Firebase Crashlytics to see which features are
@@ -264,13 +281,13 @@ used and to fix errors.</p>
   <li><strong>What is sent:</strong> the screens you open and the actions you take (e.g. starting and
     completing a test, the capture mode, the color type found and its confidence level, whether the light
     was suitable, why a test was rejected; using the drape test, refining, sharing, unlocking with an ad
-    and purchasing, and their outcome); the app version, device model, Android version, language and the
+    and purchasing, and their outcome); the app version, device model, operating system version, language and the
     approximate country/region derived from the IP address; random app installation identifiers created
     by Firebase. If the App crashes: the error trace, the state of the app and device at the time of the
     crash and the name of the open screen.</li>
   <li><strong>What is not sent:</strong> your photo, your portrait, your measured colors, your answers to
-    the refine questions, purchase payment details. Analytics does not collect your advertising ID or your
-    Android ID and is not used for ad personalization.</li>
+    the refine questions, purchase payment details. Analytics does not collect your advertising ID (the Android
+    Advertising ID, or the IDFA on iOS), your Android ID or the iOS identifier for vendor (IDFV) and is not used for ad personalization.</li>
   <li><strong>Turning it off:</strong> when you turn off “Usage statistics and crash reports” on the
     About screen, the App stops sending this data and deletes crash reports that have not been sent
     yet.</li>
@@ -284,30 +301,38 @@ and rewarded ads that play only when you ask for them (to unlock the second-type
 templates). Colorsona Plus owners see no ads.</p>
 <ul>
   <li><strong>Data collected:</strong> the Google Mobile Ads SDK collects and shares with Google the IP
-    address (for approximate location), device identifiers such as the advertising ID and app set ID,
+    address (for approximate location), device identifiers such as the advertising ID (the Android Advertising ID on Android; on iOS the
+    Identifier for Advertisers, IDFA, only if you allow tracking), the app set ID on Android and the
+    identifier for vendor (IDFV) on iOS,
     device information, ad interactions and diagnostic information. This data is used to serve and
     measure ads and to prevent fraud.</li>
   <li><strong>Consent:</strong> in the European Economic Area, the United Kingdom and Switzerland,
     Google’s consent form is shown before ads; personalized ads are shown only with your consent. You
     can change your choice at any time from “Ad privacy options” on the About screen (this option appears
     only where required).</li>
-  <li><strong>Other regions:</strong> you can reset or delete your advertising ID in Android settings
-    (Privacy &gt; Ads).</li>
+  <li><strong>Tracking permission on iOS:</strong> you are asked for Apple’s tracking permission (App
+    Tracking Transparency). Google’s consent message may show a short explanation before it. If you
+    decline, the IDFA is not used and ads are shown without tracking you across other companies’ apps and
+    websites.</li>
+  <li><strong>Advertising ID:</strong> on Android you can reset or delete your advertising ID in settings
+    (Privacy &gt; Ads). On iOS you can change tracking permission at any time in <em>Settings &gt; Privacy
+    &amp; Security &gt; Tracking</em>.</li>
 </ul>
 <p>To learn how Google uses this data, see
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites
 or apps that use our services</a>.</p>
 
 <h2>6. Purchases (Colorsona Plus)</h2>
-<p>Colorsona Plus is a one-time purchase made through Google Play: it removes ads and permanently unlocks
-the second-type comparison and all share templates. Payment is taken by Google Play and is subject to
-Google Play’s terms; we never see your card or payment details. The App only receives confirmation from
-Google Play that the purchase was completed and stores the Plus status on your device.</p>
+<p>Colorsona Plus is a one-time purchase made through Google Play on Android and the App Store on iOS: it removes ads and permanently unlocks
+the second-type comparison and all share templates. Payment is taken by Google Play or Apple and is
+subject to that store’s terms; we never see your card or payment details. The App only receives
+confirmation from the store that the purchase was completed and stores the Plus status on your device.
+On iOS, “Restore purchases” on the About screen reactivates your purchase on a new device.</p>
 
 <h2>7. Celebrity photos downloaded from Wikimedia</h2>
 <p>The celebrity photos shown in the color season guide and on the result screen are downloaded from
 Wikimedia Commons, operated by the Wikimedia Foundation. During these requests Wikimedia can see your
-device’s IP address, the App’s name (“Colorsona/1.0”) and the requested photo. This information is
+device’s IP address, the App’s name (“Colorsona/1.0”, or “Colorsona/1.0 (iOS)” on iOS) and the requested photo. This information is
 subject to the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia
 Foundation Privacy Policy</a>. Your photo, your results and any other data are not sent with these
 requests.</p>
@@ -332,7 +357,7 @@ Notice</a>.</p>
 
 <h2>10. Sharing and international transfers</h2>
 <p>We share data only with the service providers described in this policy: Google LLC (Firebase, AdMob,
-Google Play, MediaPipe) and the Wikimedia Foundation. Their servers may be located outside Türkiye
+Google Play, MediaPipe), Apple Inc. (App Store, on iOS only) and the Wikimedia Foundation. Their servers may be located outside Türkiye
 (e.g. in the United States and the European Union); transferred data is subject to the policies linked
 above.</p>
 
@@ -342,7 +367,7 @@ above.</p>
   <li>Usage statistics: according to the data retention setting in Google Analytics (2 months by default
     for user- and event-level data; aggregated reports may be kept longer).</li>
   <li>Crash reports: 90 days, by Firebase Crashlytics.</li>
-  <li>Information received by Google (AdMob, Google Play, MediaPipe) and Wikimedia: for the periods set
+  <li>Information received by Google (AdMob, Google Play, MediaPipe), Apple and Wikimedia: for the periods set
     out in their own policies.</li>
 </ul>
 
@@ -351,7 +376,8 @@ above.</p>
 Data Protection Regulation (GDPR), you have the right to access your data, ask for it to be corrected or
 deleted, object to its processing, withdraw your consent and lodge a complaint. You can always access
 and delete the data on your device yourself. You can manage usage statistics and crash reports on the
-About screen and ad consent under “Ad privacy options”. You can send any questions or requests to the
+About screen and ad consent under “Ad privacy options”; on iOS you can manage tracking permission in the device
+settings. You can send any questions or requests to the
 email address below.</p>
 
 <h2>13. Children</h2>

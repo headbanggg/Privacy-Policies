@@ -5,7 +5,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 
 | Uygulama | Klasör | Adres |
 | --- | --- | --- |
-| Colorsona (Android) | `colorsona/` | https://headbanggg.github.io/Privacy-Policies/colorsona/ |
+| Colorsona (Android + iOS) | `colorsona/` | https://headbanggg.github.io/Privacy-Policies/colorsona/ |
 | Discolight (Android + iOS) | `discolight/` | https://headbanggg.github.io/Privacy-Policies/discolight/ |
 | El Feneri (Flashlight) | `flashlight/` | https://headbanggg.github.io/Privacy-Policies/flashlight/ |
 | Metalix (Android + iOS) | `metalix/` | https://headbanggg.github.io/Privacy-Policies/metalix/ |
@@ -28,5 +28,7 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
 - Metalix event listesi: `~/Downloads/Metalix/android` → `app/.../analytics/Analytics.kt` (`Event`, `Param`)
   ve `MetalixViewModel.kt` (`analytics.log` çağrıları). AdMob banner'ı `metalix.adsEnabled` ile açılır.
 - El Feneri event listesi: `~/Documents/GitHub/flashlight-android` → `LightViewModel.kt` (`logEvent` çağrıları)
-- Colorsona: veri toplamaz; kullanılan dış hizmetler `~/Documents/GitHub/Colorsona/README.md` →
-  "Gizlilik" bölümünde (Wikimedia ünlü fotoğrafları, MediaPipe ölçümleri).
+- Colorsona: event listesi `~/Documents/GitHub/Colorsona` → `app/.../domain/telemetry/AppEvent.kt` ve
+  `~/Documents/GitHub/Colorsona-iOS` → `Packages/ColorsonaDomain/Sources/ColorsonaDomain/Telemetry/AppEvent.swift`
+  (iki platformda aynı adlar). Dış hizmetler (Wikimedia ünlü fotoğrafları, MediaPipe ölçümleri) Android
+  README'sinin "Gizlilik" bölümünde.
