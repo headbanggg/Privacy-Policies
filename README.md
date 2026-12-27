@@ -33,6 +33,6 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
   `~/Documents/GitHub/Colorsona-iOS` → `Packages/ColorsonaDomain/Sources/ColorsonaDomain/Telemetry/AppEvent.swift`
   (iki platformda aynı adlar). Dış hizmetler (Wikimedia ünlü fotoğrafları, MediaPipe ölçümleri) Android
   README'sinin "Gizlilik" bölümünde.
-- QRicket: event listesi `~/Documents/GitHub/QRicket` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
+- QRicket: event listesi `~/Documents/GitHub/QRicket-Android` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
   saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
