@@ -10,6 +10,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 | El Feneri (Flashlight) | `flashlight/` | https://headbanggg.github.io/Privacy-Policies/flashlight/ |
 | Metalix (Android + iOS) | `metalix/` | https://headbanggg.github.io/Privacy-Policies/metalix/ |
 | Oktavia | `oktavia/` | https://headbanggg.github.io/Privacy-Policies/oktavia/ |
+| QRicket | `qricket/` | https://headbanggg.github.io/Privacy-Policies/qricket/ |
 | Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
 
 ## Yeni uygulama eklemek
@@ -32,3 +33,6 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
   `~/Documents/GitHub/Colorsona-iOS` → `Packages/ColorsonaDomain/Sources/ColorsonaDomain/Telemetry/AppEvent.swift`
   (iki platformda aynı adlar). Dış hizmetler (Wikimedia ünlü fotoğrafları, MediaPipe ölçümleri) Android
   README'sinin "Gizlilik" bölümünde.
+- QRicket: event listesi `~/Documents/GitHub/QRicket` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
+  saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
+  `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
