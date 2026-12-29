@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QRicket – Veri silme / Data deletion</title>
+  <style>
+    :root { color-scheme: light dark; --accent: #4F46E5; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    a { color: var(--accent); }
+    nav { margin: 1rem 0 2rem; }
+    nav a { margin-right: 1rem; font-weight: 600; }
+    .meta { color: GrayText; margin-top: 0; }
+    hr { margin: 3rem 0; border: none; border-top: 1px solid GrayText; opacity: 0.4; }
+  </style>
+</head>
+<body>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+<!-- ====================================================================== TR -->
+<article id="tr" lang="tr">
+<h1>QRicket: Verilerinizi silme</h1>
+<p class="meta">Geliştirici: Underground Mobile Apps · Son güncelleme: 29 Aralık 2026</p>
+
+<p>Bu sayfa, Underground Mobile Apps tarafından geliştirilen QRicket uygulamasıyla ilgili verilerinizi
+nasıl silebileceğinizi veya silinmesini nasıl isteyebileceğinizi anlatır. QRicket’te hesap yoktur;
+adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz. Ayrıntılar için
+<a href="../#tr">gizlilik politikasına</a> bakın.</p>
+
+<h2>1. Cihazınızdaki veriler</h2>
+<p>Geçmişiniz (okuduğunuz kodların içeriği ve kod fotoğrafları), oluşturduğunuz QR kodları ve
+tasarımları, logolar ve tercihleriniz yalnızca cihazınızda saklanır. Bunları kendiniz, hemen
+silebilirsiniz:</p>
+<ul>
+  <li><strong>Tek bir kayıt:</strong> kaydı açın ve sonuç ekranından silin.</li>
+  <li><strong>Geçmişin tamamı:</strong> Geçmiş ekranından geçmişi temizleyin (favoriler korunur).</li>
+  <li><strong>Tüm veriler:</strong> Android’de <strong>Ayarlar › Uygulamalar › QRicket › Depolama</strong>
+    bölümünü açın ve <strong>Verileri temizle</strong> (veya <strong>Depolamayı temizle</strong>) seçeneğine
+    dokunun.</li>
+</ul>
+<p>Uygulamayı kaldırmak da bu verilerin hepsini siler. Tercihleriniz ve QRicket Plus durumunuz Google’ın
+bulut yedeğine de dahil edilir; bu yedeği Google hesabınızın yedekleme ayarlarından silebilirsiniz.
+Dışa aktardığınız CSV ve yedek dosyalarını Uygulama silemez; bunları kaydettiğiniz yerden kendiniz
+silmelisiniz.</p>
+
+<h2>2. Google Firebase’e gönderilen veriler</h2>
+<p>Uygulama; kullanım istatistiklerini (açılan ekranlar ve yapılan işlemler; kodlarınızın içeriği hariç),
+cihaz bilgilerini ve çökme raporlarını Google Firebase aracılığıyla toplar.</p>
+<p><strong>Göndermeyi durdurmak için:</strong> <strong>Ayarlar › Gizlilik › Kullanım istatistiklerini
+paylaş</strong> seçeneğini kapatın. Uygulama bu verileri göndermeyi bırakır ve henüz gönderilmemiş çökme
+raporlarını siler.</p>
+<p><strong>Gönderilmiş verilerin silinmesini istemek için:</strong></p>
+<ol>
+  <li><a href="mailto:undergroundmobileapps@gmail.com?subject=QRicket%20veri%20silme%20talebi">undergroundmobileapps@gmail.com</a>
+    adresine <strong>“QRicket veri silme talebi”</strong> konulu bir e-posta gönderin.</li>
+  <li>Mümkünse cihaz modelinizi ve uygulamayı yaklaşık hangi tarihlerde kullandığınızı yazın.</li>
+  <li>Talebinize en geç 30 gün içinde cevap veririz.</li>
+</ol>
+<p>Hesap olmadığı için Firebase’deki kayıtları adınızla veya e-posta adresinizle eşleştiremeyiz. Bu
+nedenle bazı kayıtları size ait olarak bulup tek tek silemeyebiliriz; durumu cevabımızda açıkça
+belirtiriz. Bu veriler her durumda aşağıdaki sürelerin sonunda otomatik olarak silinir:</p>
+<ul>
+  <li><strong>Google Analytics:</strong> kullanıcı ve etkinlik düzeyindeki veriler, Google Analytics’teki
+    veri saklama ayarına göre (varsayılan 2 ay). Kimseyi tanımlamayan toplu raporlar daha uzun süre
+    saklanabilir.</li>
+  <li><strong>Firebase Crashlytics:</strong> çökme raporları 90 gün.</li>
+</ul>
+
+<h2>3. Reklam verileri (Google AdMob)</h2>
+<p>Sonuç ekranındaki reklam için Google AdMob; reklam kimliği, IP adresi ve reklam etkileşimleri gibi
+verileri toplar. Bu veriler Google tarafından tutulur ve Google’ın politikalarına tabidir; bizim bu
+verilere erişimimiz yoktur. Yapabilecekleriniz:</p>
+<ul>
+  <li>Android Reklam Kimliğinizi Android ayarlarındaki <strong>Gizlilik › Reklamlar</strong> (bazı
+    cihazlarda <strong>Google › Reklamlar</strong>) bölümünden sıfırlayabilir veya silebilirsiniz. Böylece
+    daha önce toplanan veriler yeni kimlikle ilişkilendirilmez.</li>
+  <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de reklam izninizi Uygulamadaki
+    <strong>Ayarlar › Gizlilik › Reklam gizlilik seçenekleri</strong>nden değiştirebilirsiniz.</li>
+</ul>
+
+<h2>4. Google ML Kit</h2>
+<p>Kodları okuyan ML Kit’in Google’a gönderdiği teknik ölçümler (cihaz modeli, uygulama sürümü,
+performans) Google tarafından tutulur; bizim bu verilere erişimimiz yoktur. Ayrıntılar için
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit veri açıklamasına</a>
+bakın.</p>
+
+<h2>5. QRicket Plus satın alımı</h2>
+<p>Satın alma kaydı ve ödeme bilgileri Google Play tarafından tutulur; bunları göremeyiz ve silemeyiz.
+Uygulama yalnızca Plus’ın açık olduğunu cihazınızda saklar; bu bilgi 1. bölümdeki adımlarla silinir ve
+aynı Google hesabıyla Uygulamayı açtığınızda Plus yeniden tanınır. İade için
+<a href="https://support.google.com/googleplay/answer/2479637?hl=tr">Google Play geri ödeme
+politikalarına</a> bakın.</p>
+
+<h2>İletişim</h2>
+<p>Underground Mobile Apps<br>
+<a href="mailto:undergroundmobileapps@gmail.com">undergroundmobileapps@gmail.com</a></p>
+</article>
+
+<hr>
+
+<!-- ====================================================================== EN -->
+<article id="en" lang="en">
+<h1>QRicket: Deleting your data</h1>
+<p class="meta">Developer: Underground Mobile Apps · Last updated: December 29, 2026</p>
+
+<p>This page explains how you can delete, or ask us to delete, your data related to the QRicket app
+developed by Underground Mobile Apps. QRicket has no accounts; we do not ask for your name, email
+address or phone number. For details, see the <a href="../#en">privacy policy</a>.</p>
+
+<h2>1. Data on your device</h2>
+<p>Your history (the content of the codes you scan and the pictures of codes), the QR codes you create
+and their designs, logos and your preferences are stored only on your device. You can delete them
+yourself, immediately:</p>
+<ul>
+  <li><strong>One record:</strong> open the record and delete it from the result screen.</li>
+  <li><strong>The whole history:</strong> clear the history from the History screen (favorites are
+    kept).</li>
+  <li><strong>All data:</strong> on Android, open <strong>Settings › Apps › QRicket › Storage</strong> and
+    tap <strong>Clear data</strong> (or <strong>Clear storage</strong>).</li>
+</ul>
+<p>Uninstalling the app also deletes all of this data. Your preferences and QRicket Plus status are also
+included in Google’s cloud backup; you can delete that backup in the backup settings of your Google
+account. The app cannot delete the CSV and backup files you exported; delete them yourself from where
+you saved them.</p>
+
+<h2>2. Data sent to Google Firebase</h2>
+<p>The app collects usage statistics (the screens you open and the actions you take, never the content of
+your codes), device information and crash reports through Google Firebase.</p>
+<p><strong>To stop sending it:</strong> turn off <strong>Settings › Privacy › Share usage
+statistics</strong>. The app stops sending this data and deletes crash reports that have not been sent
+yet.</p>
+<p><strong>To ask for data already sent to be deleted:</strong></p>
+<ol>
+  <li>Send an email with the subject <strong>“QRicket data deletion request”</strong> to
+    <a href="mailto:undergroundmobileapps@gmail.com?subject=QRicket%20data%20deletion%20request">undergroundmobileapps@gmail.com</a>.</li>
+  <li>If possible, include your device model and roughly when you used the app.</li>
+  <li>We will reply within 30 days.</li>
+</ol>
+<p>Because there are no accounts, we cannot match Firebase records to your name or email address. We
+may therefore not be able to find and delete some records as yours; we will tell you clearly in our
+reply. In any case, this data is deleted automatically at the end of the following periods:</p>
+<ul>
+  <li><strong>Google Analytics:</strong> user and event level data, according to the data retention
+    setting in Google Analytics (2 months by default). Aggregated reports that do not identify anyone may
+    be kept longer.</li>
+  <li><strong>Firebase Crashlytics:</strong> crash reports after 90 days.</li>
+</ul>
+
+<h2>3. Advertising data (Google AdMob)</h2>
+<p>For the ad on the result screen, Google AdMob collects data such as the advertising ID, the IP address
+and ad interactions. This data is kept by Google and is subject to Google’s policies; we have no access
+to it. What you can do:</p>
+<ul>
+  <li>You can reset or delete your Android Advertising ID under <strong>Privacy › Ads</strong> in Android
+    settings (on some devices <strong>Google › Ads</strong>). Data collected earlier is then no longer
+    associated with the new ID.</li>
+  <li>In the European Economic Area, the United Kingdom and Switzerland, you can change your ad consent
+    under <strong>Settings › Privacy › Ad privacy options</strong> in the app.</li>
+</ul>
+
+<h2>4. Google ML Kit</h2>
+<p>The technical metrics that ML Kit, which reads the codes, sends to Google (device model, app version,
+performance) are kept by Google; we have no access to them. For details, see the
+<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</p>
+
+<h2>5. QRicket Plus purchase</h2>
+<p>The purchase record and payment details are kept by Google Play; we cannot see or delete them. The app
+only stores on your device that Plus is active; this is deleted with the steps in section 1, and Plus is
+recognized again when you open the app with the same Google account. For refunds, see
+<a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play’s refund
+policies</a>.</p>
+
+<h2>Contact</h2>
+<p>Underground Mobile Apps<br>
+<a href="mailto:undergroundmobileapps@gmail.com">undergroundmobileapps@gmail.com</a></p>
+</article>
+</body>
+</html>

@@ -13,6 +13,11 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 | QRicket | `qricket/` | https://headbanggg.github.io/Privacy-Policies/qricket/ |
 | Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
 
+Veri silme sayfaları (Play Console > Data safety > veri silme bağlantısı):
+
+- QRicket: https://headbanggg.github.io/Privacy-Policies/qricket/delete/
+- Typeverse: https://headbanggg.github.io/Privacy-Policies/typeverse/delete/
+
 ## Yeni uygulama eklemek
 
 1. `<uygulama>/index.html` oluşturun (örnek: `typeverse/index.html`, Türkçe `#tr` ve İngilizce `#en`).
