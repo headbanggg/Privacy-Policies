@@ -5,6 +5,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 
 | Uygulama | Klasör | Adres |
 | --- | --- | --- |
+| Caplo | `caplo/` | https://headbanggg.github.io/Privacy-Policies/caplo/ |
 | Colorsona (Android + iOS) | `colorsona/` | https://headbanggg.github.io/Privacy-Policies/colorsona/ |
 | Discolight (Android + iOS) | `discolight/` | https://headbanggg.github.io/Privacy-Policies/discolight/ |
 | El Feneri (Flashlight) | `flashlight/` | https://headbanggg.github.io/Privacy-Policies/flashlight/ |
@@ -38,6 +39,10 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
   `~/Documents/GitHub/Colorsona-iOS` → `Packages/ColorsonaDomain/Sources/ColorsonaDomain/Telemetry/AppEvent.swift`
   (iki platformda aynı adlar). Dış hizmetler (Wikimedia ünlü fotoğrafları, MediaPipe ölçümleri) Android
   README'sinin "Gizlilik" bölümünde.
+- Caplo: event listesi `~/Documents/GitHub/Caplo - Android` → `core/domain/.../analytics/Analytics.kt`
+  (`AnalyticsEvent`). Galeri klasörleri `core/data/.../media/GalleryStore.kt`, özel klasörler ve çöp kutusu
+  `core/data/.../repository/DefaultLibraryRepository.kt`. AdMob bannerı yalnızca Kütüphane ekranında, Pro
+  `core/billing/.../PlayBillingPro.kt` (`caplo_pro`).
 - QRicket: event listesi `~/Documents/GitHub/QRicket-Android` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
   saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
