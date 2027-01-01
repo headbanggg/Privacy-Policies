@@ -47,7 +47,11 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
 - QRicket: event listesi `~/Documents/GitHub/QRicket-Android` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
   saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
-- Wakepad: internet izni, analytics ve reklam yok. İzinler `~/Downloads/Wakepad/app/src/main/AndroidManifest.xml`,
-  cihazda saklananlar `data/settings/DataStoreSettingsRepository.kt`, görünen ad (telefonun Bluetooth adını
-  değiştirme) `data/hid/BluetoothMouseRepository.kt` (`showName`). Android yedeklemesi açık (`allowBackup`);
-  telefonun asıl Bluetooth adı yedeğe girmeyen `noBackupFilesDir` içinde (`di/AppModule.kt`, `@NotBackedUp`).
+- Wakepad: analytics ve reklam yok. İnternet izni yalnızca Google Play Billing kütüphanesinden geliyor (Pro satın
+  alma, `data/billing/PlayBillingPro.kt`, ürün `wakepad_pro`). İzinler `~/Downloads/Wakepad/app/src/main/AndroidManifest.xml`
+  (birleşmiş manifestte INTERNET ve ACCESS_NETWORK_STATE billing'den), cihazda saklananlar
+  `data/settings/DataStoreSettingsRepository.kt`, görünen ad (telefonun Bluetooth adını değiştirme, Pro)
+  `data/hid/BluetoothMouseRepository.kt` (`showName`). Android yedeklemesi açık (`allowBackup`); telefonun asıl
+  Bluetooth adı yedeğe girmeyen `noBackupFilesDir` içinde (`di/AppModule.kt`, `@NotBackedUp`). Event'ler
+  `domain/analytics/Analytics.kt` içinde tanımlı ama şimdilik hiçbir yere gitmiyor (`NoOpAnalytics`); Firebase
+  eklenince politikaya "Kullanım istatistikleri" bölümü eklenmeli.
