@@ -49,4 +49,5 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
 - Wakepad: internet izni, analytics ve reklam yok. İzinler `~/Downloads/Wakepad/app/src/main/AndroidManifest.xml`,
   cihazda saklananlar `data/settings/DataStoreSettingsRepository.kt`, görünen ad (telefonun Bluetooth adını
-  değiştirme) `data/hid/BluetoothMouseRepository.kt` (`showName`). Android yedeklemesi açık (`allowBackup`).
+  değiştirme) `data/hid/BluetoothMouseRepository.kt` (`showName`). Android yedeklemesi açık (`allowBackup`);
+  telefonun asıl Bluetooth adı yedeğe girmeyen `noBackupFilesDir` içinde (`di/AppModule.kt`, `@NotBackedUp`).
