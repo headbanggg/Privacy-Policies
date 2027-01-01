@@ -13,6 +13,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 | Oktavia | `oktavia/` | https://headbanggg.github.io/Privacy-Policies/oktavia/ |
 | QRicket | `qricket/` | https://headbanggg.github.io/Privacy-Policies/qricket/ |
 | Typeverse | `typeverse/` | https://headbanggg.github.io/Privacy-Policies/typeverse/ |
+| Wakepad | `wakepad/` | https://headbanggg.github.io/Privacy-Policies/wakepad/ |
 
 Veri silme sayfaları (Play Console > Data safety > veri silme bağlantısı):
 
@@ -46,3 +47,6 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
 - QRicket: event listesi `~/Documents/GitHub/QRicket-Android` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
   saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
+- Wakepad: internet izni, analytics ve reklam yok. İzinler `~/Downloads/Wakepad/app/src/main/AndroidManifest.xml`,
+  cihazda saklananlar `data/settings/DataStoreSettingsRepository.kt`, görünen ad (telefonun Bluetooth adını
+  değiştirme) `data/hid/BluetoothMouseRepository.kt` (`showName`). Android yedeklemesi açık (`allowBackup`).
