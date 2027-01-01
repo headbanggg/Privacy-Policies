@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cradlecast – Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --accent: #8A5310; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    a { color: var(--accent); }
+    @media (prefers-color-scheme: dark) { :root { --accent: #F3B562; } }
+    nav { margin: 1rem 0 2rem; }
+    nav a { margin-right: 1rem; font-weight: 600; }
+    .meta { color: GrayText; margin-top: 0; }
+    hr { margin: 3rem 0; border: none; border-top: 1px solid GrayText; opacity: 0.4; }
+  </style>
+</head>
+<body>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+<!-- ====================================================================== TR -->
+<article id="tr" lang="tr">
+<h1>Cradlecast Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 1 Ocak 2027</p>
+
+<p>Bu politika, Underground Mobile Apps (“biz”) tarafından geliştirilen Cradlecast Android uygulamasının (paket
+adı <code>com.undergroundmobileapps.cradlecast</code>; “Uygulama”) hangi verileri kullandığını, bu verileri nasıl
+işlediğini ve haklarınızı açıklar. Uygulama iki telefonu bebek monitörüne dönüştürür: bebeğin odasındaki telefon
+(“bebek telefonu”) görüntüyü ve sesi yanınızdaki telefona (“ebeveyn telefonu”) gönderir.</p>
+
+<h2>1. Özet</h2>
+<ul>
+  <li>Hesap oluşturmanız gerekmez. Adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz.</li>
+  <li>Bebeğinizin görüntüsü ve sesi yalnızca iki telefonunuz arasında, yerel Wi-Fi üzerinden şifreli olarak
+    gider. Kaydedilmez; bize, bir sunucuya veya internete gönderilmez.</li>
+  <li>Ağlama tespiti bebek telefonunun kendisinde, internetsiz yapılır.</li>
+  <li>Gece günlüğü ve ayarlarınız yalnızca cihazınızda saklanır.</li>
+  <li>Uygulamayı geliştirmek için Google Analytics for Firebase ile kullanım istatistikleri toplarız. Bu
+    varsayılan olarak açıktır ve <em>Ayarlar</em> ekranından kapatılabilir.</li>
+  <li>Reklam göstermeyiz, Android Reklam Kimliği’ni toplamayız ve verilerinizi satmayız.</li>
+  <li>İsteğe bağlı Cradlecast Pro satın alımı Google Play üzerinden yapılır.</li>
+</ul>
+
+<h2>2. Görüntü ve ses</h2>
+<ul>
+  <li>Bebek telefonunun kamerası ve mikrofonu yalnızca yayın sırasında çalışır; bu sırada Android bildirim
+    çubuğunda bir bildirim görünür.</li>
+  <li>Görüntü ve ses WebRTC ile şifrelenerek doğrudan ebeveyn telefonuna gider. İki telefon ya ebeveyn
+    telefonunun açtığı geçici bir Wi-Fi ağıyla ya da evinizdeki Wi-Fi ağıyla bağlanır. Akış internete çıkmaz ve
+    hiçbir sunucudan geçmez.</li>
+  <li>Görüntü ve ses hiçbir yerde kaydedilmez veya saklanmaz.</li>
+  <li>Telefonlar, ebeveyn telefonunda gösterilen QR kodla eşleşir. QR kod geçici Wi-Fi ağının adını ve
+    şifresini, ebeveyn telefonunun yerel ağ adresini ve her izlemede yeniden üretilen bir eşleşme anahtarını
+    içerir. Telefonlar arasındaki mesajlar bu anahtarla doğrulanır. QR kodu yalnızca kendi telefonunuza
+    okutun.</li>
+  <li>Telefonlar birbirine ayrıca şunları gönderir: cihaz modelinin adı (ör. “SM-A525F”); bebek telefonunun pil
+    yüzdesi, şarj durumu, tahmini kalan süresi ve ısınma seviyesi; görüntünün açık olup olmadığı; yarım saniyede
+    bir ses özeti (ses seviyesi ve ağlama olasılığı); bebek telefonunda Pro olup olmadığı.</li>
+</ul>
+
+<h2>3. Ağlama tespiti</h2>
+<p>Bebek telefonu mikrofondan gelen sesi, telefonun kendisinde çalışan açık kaynak YAMNet ses modeliyle inceler.
+Ses kaydedilmez ve internete gönderilmez. Ebeveyn telefonuna yalnızca ses seviyesi ve ağlama olasılığı olmak
+üzere iki sayı gider; uyarı kararı ebeveyn telefonunda verilir.</p>
+
+<h2>4. İzinler</h2>
+<ul>
+  <li><strong>Kamera:</strong> bebek telefonunda görüntü yayını ve eşleşme QR kodunu okutmak için.</li>
+  <li><strong>Mikrofon:</strong> bebek telefonunda ses yayını ve ağlama tespiti için.</li>
+  <li><strong>Yakındaki Wi-Fi cihazları (Android 13 ve sonrası) veya konum (Android 12 ve öncesi):</strong>
+    ebeveyn telefonunun geçici Wi-Fi ağını açabilmesi ve bebek telefonunun bu ağa katılabilmesi için Android’in
+    istediği izin. Uygulama konumunuzu kullanmaz ve saklamaz.</li>
+  <li><strong>Wi-Fi ve ağ durumu:</strong> Wi-Fi’ın açık olup olmadığını görmek, ağa katılmak ve iki telefonu
+    bağlamak için.</li>
+  <li><strong>İnternet:</strong> iki telefon arasındaki yerel bağlantı için de gereklidir. İnternete yalnızca
+    Google Play (Pro satın alımı) ve Firebase (kullanım istatistikleri ve deneme süresi ayarı) için çıkılır.</li>
+  <li><strong>Bildirimler:</strong> izleme durumunu, bağlantı kopmasını ve ağlama uyarılarını göstermek için. Bu
+    izin zorunlu değildir.</li>
+  <li><strong>Ön plan hizmeti, uyanık tutma ve Wi-Fi kilidi:</strong> telefonların ekranı kapalıyken de izlemenin
+    sürmesi için.</li>
+  <li><strong>Titreşim:</strong> bağlantı koptuğunda alarmla birlikte titremek için.</li>
+  <li><strong>Rahatsız Etmeyin erişimi (isteğe bağlı):</strong> bebek telefonunu “sessize al” seçeneği için. İzleme
+    bitince önceki ayar geri gelir.</li>
+</ul>
+
+<h2>5. Cihazınızda saklanan veriler</h2>
+<ul>
+  <li><strong>Gece günlüğü</strong> (yalnızca ebeveyn telefonunda): izleme, ağlama, odada ses, bağlantı kopması,
+    düşük pil ve ısınma olaylarının başlangıç ve bitiş saatleri. En fazla 500 olay ve 30 gün tutulur; Uygulamadan
+    silinebilir.</li>
+  <li><strong>Ayarlar:</strong> ses uyarısı, pil tasarrufu, gece görüşü, ekran parlaklığı, gece lambası ve
+    kendiliğinden karartma tercihleri ile kullanım istatistiği tercihi.</li>
+  <li><strong>Pro ve deneme:</strong> Pro’nun açık olup olmadığı, ücretsiz denemenin başladığı an ve süresi.</li>
+  <li><strong>Firebase verileri:</strong> Firebase’in cihazda tuttuğu kimlikler ve son alınan deneme süresi
+    ayarı.</li>
+</ul>
+<p>Bu veriler Uygulamanın cihazdaki özel klasöründe tutulur ve bize gönderilmez (6. bölümdeki kullanım
+istatistikleri hariç). Uygulamanın Android yedeklemesi kapalıdır; bu veriler Google hesabınıza yedeklenmez.
+Uygulamayı kaldırmak veya Android ayarlarından verilerini temizlemek bu verileri siler; Google Play’deki satın
+alımınız silinmez.</p>
+
+<h2>6. Kullanım istatistikleri (Google Analytics for Firebase)</h2>
+<p>Uygulamanın nasıl kullanıldığını anlamak ve bağlantı sorunlarını bulmak için Google LLC’nin Google Analytics
+for Firebase hizmetini kullanırız. Bu varsayılan olarak açıktır. <em>Ayarlar &gt; Kullanım istatistiklerini
+paylaş</em> seçeneğini kapattığınızda hiçbir kullanım verisi gönderilmez ve cihazdaki analiz kimliği
+silinir.</p>
+<ul>
+  <li><strong>Uygulama kullanımı:</strong> açılan ekranlar; telefonun bebek mi ebeveyn telefonu mu olarak
+    kullanıldığı; izlemenin başlaması, bağlantı biçimi (telefondan telefona veya ev Wi-Fi’ı), bağlanma süresi,
+    bağlanamama nedeni ve izleme süresi; bağlantı kopmaları ve süreleri; ses uyarılarının türü (ağlama veya ses);
+    görüntüyü açıp kapatma, kamera değiştirme, yakınlaştırma, resim içinde resim, gece görüşü ve bebek
+    telefonundaki gece özelliklerinin kullanımı; ses uyarısı ve pil tasarrufu ayarları; Pro ekranının açılması,
+    satın alma adımları ve denemenin başlaması.</li>
+  <li><strong>Cihaz ve uygulama bilgileri:</strong> cihaz modeli, işletim sistemi sürümü, dil, uygulama sürümü,
+    uygulama örnek kimliği (app instance ID), kullanım süresi ve oturumlar.</li>
+  <li><strong>Yaklaşık konum:</strong> IP adresinizden türetilen ülke ve şehir düzeyinde konum. IP adresinin
+    kendisi Google Analytics’te saklanmaz.</li>
+</ul>
+<p>Kullanım istatistikleri görüntü, ses, isim, cihazınıza verdiğiniz ad, serbest metin, kesin konum veya Android
+Reklam Kimliği içermez.</p>
+
+<h2>7. Deneme süresi ayarı (Firebase Remote Config)</h2>
+<p>Uygulama açıldığında Cradlecast Pro ücretsiz denemesinin kaç gece süreceğini Firebase Remote Config’ten alır.
+Bu sorgu sırasında Firebase kurulum kimliği ile uygulama sürümü ve dil gibi cihaz bilgileri Google’a gider.
+Kullanım istatistiklerini kapatsanız da bu ayar alınır; sorgu kullanım verisi içermez.</p>
+
+<h2>8. Satın alımlar (Cradlecast Pro)</h2>
+<p>Cradlecast Pro, Google Play üzerinden yapılan tek seferlik bir satın almadır: ağlama tespitini, gece görüşünü,
+yakınlaştırmayı, resim içinde resmi, kalan pil süresini ve 30 günlük gece günlüğünü açar. Yeni kullanıcılara
+birkaç gecelik ücretsiz deneme sunulabilir. Ödeme Google Play tarafından alınır ve Google Play koşullarına
+tabidir; kart veya ödeme bilgilerinizi görmeyiz. Uygulama Google Play’den yalnızca ürünün fiyatını ve satın
+almanın tamamlandığı bilgisini alır, satın almayı cihazda onaylar ve Pro durumunu cihazınızda saklar. Bir
+telefonda etkin olan Pro, bağlandığı diğer telefonda da o izleme boyunca kullanılabilir. “Satın alımı geri
+yükle” ile satın almanızı aynı Google hesabıyla başka bir cihazda yeniden etkinleştirebilirsiniz.</p>
+
+<h2>9. Verileri nasıl kullanırız</h2>
+<ul>
+  <li>Uygulamanın nasıl kullanıldığını anlamak ve Uygulamayı geliştirmek.</li>
+  <li>Bağlanamama ve bağlantı kopması gibi sorunları bulup düzeltmek.</li>
+  <li>Ücretsiz denemenin süresini belirlemek.</li>
+</ul>
+<p>Verilerinizi satmayız ve reklam amacıyla kullanmayız.</p>
+
+<h2>10. Paylaşım ve yurt dışına aktarım</h2>
+<p>Kullanım istatistikleri ve deneme süresi ayarı Google tarafından bizim adımıza işlenir; satın alımlar Google
+LLC’nin Google Play hizmeti üzerinden gerçekleşir. Google’ın sunucuları Türkiye dışında (ör. ABD ve Avrupa
+Birliği) bulunabilir. Ayrıntılar için <a href="https://policies.google.com/privacy">Google Gizlilik
+Politikası</a> ve <a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a> sayfalarına
+bakabilirsiniz. Yasal bir zorunluluk olmadıkça verilerinizi başka üçüncü kişilerle paylaşmayız.</p>
+
+<h2>11. Saklama süresi</h2>
+<ul>
+  <li>Cihazınızdaki veriler: Uygulamayı kaldırana veya verilerini temizleyene kadar; gece günlüğündeki olaylar en
+    fazla 30 gün.</li>
+  <li>Google Analytics: kullanıcı ve etkinlik düzeyindeki veriler en fazla 14 ay. Toplu raporlar daha uzun süre
+    saklanabilir.</li>
+  <li>Firebase kurulum kimlikleri ve Remote Config: Google’ın Firebase için belirlediği süreler boyunca.</li>
+  <li>Google Play’in aldığı satın alma bilgileri: Google’ın kendi politikalarında belirtilen süreler
+    boyunca.</li>
+</ul>
+
+<h2>12. Haklarınız</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uygulanabildiği ölçüde Avrupa Birliği Genel Veri
+Koruma Tüzüğü (GDPR) kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz
+etme ve şikâyette bulunma haklarına sahipsiniz. Kullanım istatistiklerini <em>Ayarlar</em> ekranından istediğiniz
+zaman kapatabilirsiniz; bu, toplamayı durdurur ve cihazdaki analiz kimliğini siler. Cihazınızdaki diğer verileri
+Uygulamadan veya Android ayarlarından silebilirsiniz. Diğer sorular ve talepler için aşağıdaki e-posta adresine
+yazabilirsiniz.</p>
+
+<h2>13. Çocuklar</h2>
+<p>Uygulama ebeveynler ve bakım verenler için tasarlanmıştır; çocuklara yönelik değildir ve 13 yaşından küçük
+çocuklardan bilerek veri toplamayız. Bebek telefonunun kamerası bebeğinizi görüntüler, ancak bu görüntü ve ses
+yalnızca sizin telefonlarınız arasında kalır, kaydedilmez ve bize ulaşmaz.</p>
+
+<h2>14. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Güncel hali her zaman bu sayfada yayımlanır ve yürürlük tarihi
+değiştirilir.</p>
+
+<h2>15. İletişim</h2>
+<p>Underground Mobile Apps<br>
+<a href="mailto:undergroundmobileapps@gmail.com">undergroundmobileapps@gmail.com</a></p>
+</article>
+
+<hr>
+
+<!-- ====================================================================== EN -->
+<article id="en" lang="en">
+<h1>Cradlecast Privacy Policy</h1>
+<p class="meta">Effective date: January 1, 2027</p>
+
+<p>This policy explains what data the Cradlecast Android app (package name
+<code>com.undergroundmobileapps.cradlecast</code>; the “App”), developed by Underground Mobile Apps (“we”), uses, how
+it is processed, and your rights. The App turns two phones into a baby monitor: the phone in the nursery (the
+“nursery phone”) sends picture and sound to the phone with you (the “parent phone”).</p>
+
+<h2>1. Summary</h2>
+<ul>
+  <li>You do not need an account. We do not ask for your name, email address or phone number.</li>
+  <li>Your baby’s picture and sound travel only between your two phones, encrypted, over local Wi-Fi. They are
+    never recorded and never sent to us, to a server or to the internet.</li>
+  <li>Cry detection runs on the nursery phone itself, without the internet.</li>
+  <li>The night log and your settings are stored only on your device.</li>
+  <li>We collect usage statistics with Google Analytics for Firebase to improve the App. This is on by default and
+    can be turned off in the <em>Settings</em> screen.</li>
+  <li>We show no ads, do not collect the Android Advertising ID and do not sell your data.</li>
+  <li>The optional Cradlecast Pro purchase is made through Google Play.</li>
+</ul>
+
+<h2>2. Picture and sound</h2>
+<ul>
+  <li>The nursery phone’s camera and microphone run only while broadcasting; a notification is shown in the
+    Android status bar during that time.</li>
+  <li>Picture and sound are encrypted with WebRTC and go directly to the parent phone. The two phones connect
+    either through a temporary Wi-Fi network opened by the parent phone or through your home Wi-Fi network. The
+    stream never reaches the internet and never passes through any server.</li>
+  <li>Picture and sound are never recorded or stored anywhere.</li>
+  <li>The phones pair with a QR code shown on the parent phone. The QR code contains the name and password of the
+    temporary Wi-Fi network, the parent phone’s local network address and a pairing key generated anew for each
+    monitoring session. Messages between the phones are verified with this key. Only scan the QR code with your
+    own phone.</li>
+  <li>The phones also send each other: the device model name (e.g. “SM-A525F”); the nursery phone’s battery level,
+    charging state, estimated time left and heat level; whether video is on; a sound summary every half second
+    (sound level and cry probability); and whether the nursery phone has Pro.</li>
+</ul>
+
+<h2>3. Cry detection</h2>
+<p>The nursery phone analyses microphone sound with the open-source YAMNet sound model, running on the phone
+itself. The sound is not recorded and not sent to the internet. Only two numbers, the sound level and the cry
+probability, go to the parent phone; the decision to alert is made on the parent phone.</p>
+
+<h2>4. Permissions</h2>
+<ul>
+  <li><strong>Camera:</strong> on the nursery phone, to broadcast video and scan the pairing QR code.</li>
+  <li><strong>Microphone:</strong> on the nursery phone, to broadcast sound and detect crying.</li>
+  <li><strong>Nearby Wi-Fi devices (Android 13 and later) or location (Android 12 and earlier):</strong> required by
+    Android so the parent phone can open the temporary Wi-Fi network and the nursery phone can join it. The App
+    does not use or store your location.</li>
+  <li><strong>Wi-Fi and network state:</strong> to check whether Wi-Fi is on, join the network and connect the two
+    phones.</li>
+  <li><strong>Internet:</strong> also needed for the local connection between the two phones. The App reaches the
+    internet only for Google Play (Pro purchase) and Firebase (usage statistics and the trial length
+    setting).</li>
+  <li><strong>Notifications:</strong> to show the monitoring status, lost connection and crying alerts. This
+    permission is optional.</li>
+  <li><strong>Foreground service, wake lock and Wi-Fi lock:</strong> so monitoring continues while the phones’
+    screens are off.</li>
+  <li><strong>Vibration:</strong> to vibrate together with the alarm when the connection is lost.</li>
+  <li><strong>Do Not Disturb access (optional):</strong> for the “Silence this phone” option on the nursery phone.
+    The previous setting is restored when monitoring ends.</li>
+</ul>
+
+<h2>5. Data stored on your device</h2>
+<ul>
+  <li><strong>Night log</strong> (on the parent phone only): start and end times of monitoring, crying, sound in
+    the room, lost connection, low battery and overheating events. Up to 500 events and 30 days are kept; it can be
+    cleared in the App.</li>
+  <li><strong>Settings:</strong> sound alert, battery saver, night vision, screen brightness, night light and
+    auto-darken preferences, and the usage statistics preference.</li>
+  <li><strong>Pro and trial:</strong> whether Pro is active, and when the free trial started and how long it
+    lasts.</li>
+  <li><strong>Firebase data:</strong> identifiers Firebase keeps on the device and the last received trial length
+    setting.</li>
+</ul>
+<p>This data is kept in the App’s private folder on your device and is not sent to us (except the usage
+statistics in section 6). Android backup is turned off for the App; this data is not backed up to your Google
+account. Uninstalling the App or clearing its data in Android settings deletes this data; your purchase on Google
+Play is not deleted.</p>
+
+<h2>6. Usage statistics (Google Analytics for Firebase)</h2>
+<p>We use Google LLC’s Google Analytics for Firebase to understand how the App is used and to find connection
+problems. This is on by default. When you turn off <em>Settings &gt; Share usage statistics</em>, no usage data is
+sent and the analytics identifier on the device is deleted.</p>
+<ul>
+  <li><strong>App usage:</strong> screens opened; whether the phone is used as the nursery or the parent phone;
+    monitoring start, connection method (phone to phone or home Wi-Fi), time to connect, reason for failing to
+    connect and monitoring length; lost connections and how long they lasted; the type of sound alerts (crying or
+    noise); turning video on or off, switching cameras, zoom, picture-in-picture, night vision and the nursery
+    phone’s night features; sound alert and battery saver settings; opening the Pro screen, purchase steps and the
+    start of the trial.</li>
+  <li><strong>Device and app information:</strong> device model, operating system version, language, app version,
+    app instance ID, usage time and sessions.</li>
+  <li><strong>Approximate location:</strong> country and city level location derived from your IP address. The IP
+    address itself is not stored in Google Analytics.</li>
+</ul>
+<p>Usage statistics never include picture, sound, names, the name you gave your device, free text, precise
+location or the Android Advertising ID.</p>
+
+<h2>7. Trial length setting (Firebase Remote Config)</h2>
+<p>When the App opens, it gets the number of nights the Cradlecast Pro free trial lasts from Firebase Remote
+Config. During this request the Firebase installation ID and device information such as the app version and
+language are sent to Google. This setting is fetched even if you turn off usage statistics; the request contains
+no usage data.</p>
+
+<h2>8. Purchases (Cradlecast Pro)</h2>
+<p>Cradlecast Pro is a one-time purchase made through Google Play: it unlocks cry detection, night vision, zoom,
+picture-in-picture, battery time and the 30-day night log. New users may be offered a free trial of a few nights.
+Payment is taken by Google Play and is subject to Google Play’s terms; we never see your card or payment details.
+The App only receives the product’s price and confirmation from Google Play that the purchase was completed,
+acknowledges the purchase on the device and stores the Pro status on your device. Pro active on one phone can
+also be used on the phone it connects to, for that monitoring session. “Restore purchase” reactivates your
+purchase on another device signed in to the same Google account.</p>
+
+<h2>9. How we use data</h2>
+<ul>
+  <li>To understand how the App is used and to improve it.</li>
+  <li>To find and fix problems such as failing to connect and lost connections.</li>
+  <li>To set the length of the free trial.</li>
+</ul>
+<p>We do not sell your data and do not use it for advertising.</p>
+
+<h2>10. Sharing and international transfers</h2>
+<p>Usage statistics and the trial length setting are processed by Google on our behalf; purchases take place
+through Google LLC’s Google Play service. Google’s servers may be located outside Türkiye (e.g. in the United
+States and the European Union). For details, see the <a href="https://policies.google.com/privacy">Google Privacy
+Policy</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We do not
+share your data with other third parties unless required by law.</p>
+
+<h2>11. Retention</h2>
+<ul>
+  <li>Data on your device: until you uninstall the App or clear its data; night log events for up to 30
+    days.</li>
+  <li>Google Analytics: user and event level data for up to 14 months. Aggregated reports may be kept
+    longer.</li>
+  <li>Firebase installation identifiers and Remote Config: for the periods set by Google for Firebase.</li>
+  <li>Purchase information received by Google Play: for the periods set out in Google’s own policies.</li>
+</ul>
+
+<h2>12. Your rights</h2>
+<p>Under the Turkish Personal Data Protection Law No. 6698 (KVKK) and, where applicable, the EU General Data
+Protection Regulation (GDPR), you have the right to access your data, ask for it to be corrected or deleted,
+object to its processing and lodge a complaint. You can turn off usage statistics at any time in the
+<em>Settings</em> screen; this stops collection and deletes the analytics identifier on the device. You can delete
+the other data on your device in the App or in Android settings. You can send other questions and requests to the
+email address below.</p>
+
+<h2>13. Children</h2>
+<p>The App is designed for parents and caregivers; it is not directed to children, and we do not knowingly collect
+data from children under 13. The nursery phone’s camera shows your baby, but that picture and sound stay only
+between your phones, are never recorded and never reach us.</p>
+
+<h2>14. Changes</h2>
+<p>We may update this policy. The current version is always published on this page with an updated effective
+date.</p>
+
+<h2>15. Contact</h2>
+<p>Underground Mobile Apps<br>
+<a href="mailto:undergroundmobileapps@gmail.com">undergroundmobileapps@gmail.com</a></p>
+</article>
+</body>
+</html>

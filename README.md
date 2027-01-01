@@ -7,6 +7,7 @@ Underground Mobile Apps uygulamalarının gizlilik politikaları. GitHub Pages i
 | --- | --- | --- |
 | Caplo | `caplo/` | https://headbanggg.github.io/Privacy-Policies/caplo/ |
 | Colorsona (Android + iOS) | `colorsona/` | https://headbanggg.github.io/Privacy-Policies/colorsona/ |
+| Cradlecast | `cradlecast/` | https://headbanggg.github.io/Privacy-Policies/cradlecast/ |
 | Discolight (Android + iOS) | `discolight/` | https://headbanggg.github.io/Privacy-Policies/discolight/ |
 | El Feneri (Flashlight) | `flashlight/` | https://headbanggg.github.io/Privacy-Policies/flashlight/ |
 | Metalix (Android + iOS) | `metalix/` | https://headbanggg.github.io/Privacy-Policies/metalix/ |
@@ -47,6 +48,12 @@ politikası da güncellenmeli ve yürürlük tarihi her iki dilde değiştirilme
 - QRicket: event listesi `~/Documents/GitHub/QRicket-Android` → `app/.../domain/telemetry/AppEvent.kt`. Cihazda
   saklananlar ve yedekleme `res/xml/data_extraction_rules.xml`, ML Kit otomatik yakınlaştırma
   `data/camera/CameraSession.kt` (`ZoomSuggestionOptions`).
+- Cradlecast: reklam yok. Kullanım istatistiği varsayılan açık, Ayarlar'dan kapatılır. Event listesi
+  `~/Documents/GitHub/Cradlecast-Android` → `domain/.../model/Usage.kt` (`UsageEvent`) ve README'nin "Firebase"
+  bölümü; oturum event'leri `domain/.../monitor/UsageReporter.kt`. Remote Config `trial_nights`
+  (`data/.../remote/FirebaseTrialPolicy.kt`), Pro `data/.../billing/PlayPurchases.kt` (`cradlecast_pro`). Telefonlar
+  arası mesajlar `docs/PROTOCOL.md`, cihazda saklananlar `data/.../device/` (SharedPreferences, `FileEventLog`).
+  Android yedeklemesi kapalı (`allowBackup=false`). Görüntü ve ses yalnızca yerel Wi-Fi'da, WebRTC ile.
 - Wakepad: analytics ve reklam yok. İnternet izni yalnızca Google Play Billing kütüphanesinden geliyor (Pro satın
   alma, `data/billing/PlayBillingPro.kt`, ürün `wakepad_pro`). İzinler `~/Downloads/Wakepad/app/src/main/AndroidManifest.xml`
   (birleşmiş manifestte INTERNET ve ACCESS_NETWORK_STATE billing'den), cihazda saklananlar
